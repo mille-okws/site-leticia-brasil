@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letícia Brasil | Mentoria e Palestras de Liderança: Aprender a Comandar, Decidir Sem Medo</title>
+<meta name="description" content="Letícia Brasil: única mulher Founder na aviação, na manutenção e na liderança. Mentorias, palestras, livros e o Método Altitude.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#090909;
+  --panel:#111110;
+  --panel-2:#161513;
+  --gold:#c8a45d;
+  --gold-2:#e2c98f;
+  --white:#f5f2eb;
+  --muted:#c9c3b8;
+  --dim:#a19b90;
+  --line:rgba(200,164,93,.22);
+  --line-soft:rgba(245,242,235,.12);
+  --wine:#4a0f1c;
+  --sage:#a9b98a;
+  --r:3px;
+  --display:'Gloock',Georgia,serif;
+  --sans:'Schibsted Grotesk',Arial,sans-serif;
+  --tech:'Chakra Petch',Arial,sans-serif;
+  --max:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--white);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+main{overflow-x:clip;width:100%}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 32px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:#111;padding:8px 14px;z-index:200}
+.skip:focus{left:8px}
+section,header,footer{position:relative;z-index:1}
+
+/* --- scrollbars --- */
+html{scrollbar-color:var(--gold) #0d0d0c;scrollbar-width:thin}
+*{scrollbar-color:var(--gold) #0d0d0c;scrollbar-width:thin}
+::-webkit-scrollbar{width:10px;height:8px}
+::-webkit-scrollbar-track{background:#0d0d0c;border-left:1px solid var(--line)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#8a6a2e,var(--gold) 40%,var(--gold-2) 60%,#8a6a2e);border:2px solid #0d0d0c;border-radius:2px}
+::-webkit-scrollbar-thumb:hover{background:var(--gold-2)}
+::-webkit-scrollbar-corner{background:#0d0d0c}
+::selection{background:var(--gold);color:#0d0a04}
+
+/* --- liquid gold --- */
+.lg{background-image:url(assets/ouro-texto.jpg);background-size:1100px auto;background-position:0 40%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:lgflow 16s ease-in-out infinite alternate}
+@keyframes lgflow{0%{background-position:0 30%}50%{background-position:-380px 70%}100%{background-position:-700px 40%}}
+.lg-rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold-2) 50%,var(--gold) 80%,transparent);opacity:.7}
+.liquid{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+/* --- type --- */
+.kicker{font-family:var(--tech);font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.h1{font-family:var(--display);font-weight:400;font-size:clamp(2.6rem,5vw,4.6rem);line-height:1.04;letter-spacing:-.01em}
+.h2{font-family:var(--display);font-weight:400;font-size:clamp(2rem,3.6vw,3.2rem);line-height:1.08}
+.h3{font-family:var(--display);font-weight:400;font-size:clamp(1.35rem,2vw,1.7rem);line-height:1.2}
+.lead{font-size:1.08rem;color:var(--muted);max-width:60ch}
+.muted{color:var(--muted)}.dim{color:var(--dim)}
+.gold{color:var(--gold)}
+em.it{font-style:italic}
+.quote{font-family:var(--display);font-weight:400}
+
+/* --- buttons --- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:2px;font-family:var(--tech);font-weight:600;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;transition:background-position 1.2s ease,border-color .3s,color .3s,background-color .3s,translate .4s;position:relative}
+.btn:hover{translate:0 -2px}
+.btn-gold{background-image:url(assets/ouro-texto.jpg);background-size:400% auto;background-position:10% 50%;color:#120d04;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 10px 30px -12px rgba(200,164,93,.55)}
+.btn-gold:hover{background-position:80% 50%}
+.btn-line{border:1px solid var(--gold);color:var(--gold-2)}
+.btn-line:hover{background:rgba(200,164,93,.1)}
+.btn-ghost{border:1px solid var(--line-soft);color:var(--white)}
+.btn-ghost:hover{border-color:var(--gold)}
+.arrow{font-family:var(--sans);font-size:1rem;line-height:1}
+.tlink{font-family:var(--tech);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;border-bottom:1px solid transparent;transition:border-color .3s}
+.tlink:hover{border-color:var(--gold)}
+
+/* --- panels --- */
+.panel{background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:var(--r);position:relative}
+.panel.corner::before,.panel.corner::after{content:"";position:absolute;width:14px;height:14px;border-color:var(--gold);border-style:solid;pointer-events:none}
+.panel.corner::before{top:-1px;left:-1px;border-width:1px 0 0 1px}
+.panel.corner::after{bottom:-1px;right:-1px;border-width:0 1px 1px 0}
+
+/* --- section frame (rail like the original) --- */
+.section{padding:clamp(96px,11vw,150px) 0;border-top:1px solid var(--line-soft)}
+.frame{display:grid;grid-template-columns:150px 1fr;gap:40px}
+.rail{position:relative}
+.frame>*,.climb>*,.store-q>*,.lib-grid>*,.extras>*,.blog>*,.bento>*,.cost-grid>*,.mq>*{min-width:0}
+.step .btn,.diag .btn,.extra .btn{white-space:normal;text-align:center;line-height:1.3}
+.print .rail .inner{position:static}
+.rail .num{font-family:var(--tech);font-size:.85rem;color:var(--gold);font-weight:600;letter-spacing:.1em}
+.rail .lbl{display:block;margin-top:6px;font-family:var(--tech);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+.rail .inner{position:sticky;top:110px}
+.head{display:flex;flex-direction:column;gap:18px;margin-bottom:56px;max-width:860px}
+
+/* --- NAV --- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:90;background:rgba(9,9,9,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px;max-width:1400px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-box{width:38px;height:38px;border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--display);font-size:1.15rem;border-radius:2px}
+.logo-txt{font-family:var(--tech);font-size:.7rem;letter-spacing:.22em;line-height:1.3;font-weight:600}
+.logo-txt span{color:var(--gold);display:block}
+.nav-links{display:flex;gap:2px;list-style:none}
+.nav-links a{padding:8px 9px;font-size:.84rem;color:var(--muted);transition:color .25s}
+.nav-links a:hover{color:var(--gold-2)}
+.nav-cta{display:flex;gap:8px;align-items:center}
+.nav-cta .btn{padding:10px 14px;font-size:.68rem}
+.menu-btn{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:2px;align-items:center;justify-content:center}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:16px;height:1.5px;background:var(--white);position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-5px}.menu-btn span::after{top:5px}
+.mobile-menu{position:fixed;inset:74px 0 0 0;z-index:89;background:rgba(9,9,9,.98);display:none;flex-direction:column;padding:24px 28px 40px;overflow:auto}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:var(--display);font-size:1.6rem;padding:10px 0;border-bottom:1px solid var(--line-soft)}
+
+/* --- HERO --- */
+.hero{min-height:100vh;min-height:100svh;padding:120px 0 0;display:flex;align-items:stretch;overflow:hidden;border-top:0;background:radial-gradient(ellipse 60% 70% at 78% 35%,rgba(200,164,93,.11),transparent 70%),var(--bg)}
+.field{position:absolute;left:0;right:0;bottom:0;height:42%;pointer-events:none;perspective:600px;overflow:hidden;-webkit-mask-image:linear-gradient(to top,#000 10%,transparent 100%);mask-image:linear-gradient(to top,#000 10%,transparent 100%)}
+.field-plane{position:absolute;left:-50%;right:-50%;bottom:-10%;height:160%;transform:rotateX(72deg);transform-origin:bottom;background:repeating-linear-gradient(90deg,rgba(200,164,93,.2) 0 1px,transparent 1px 40px),repeating-linear-gradient(0deg,rgba(169,185,138,.08) 0 1px,transparent 1px 56px);animation:fieldmove 6s linear infinite}
+@keyframes fieldmove{to{background-position:0 0,0 56px}}
+.horizon{position:absolute;left:0;right:0;bottom:42%;}
+.hero-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:56px;width:100%;align-items:center}
+.hero-copy{padding:40px 0 9vh;position:relative;z-index:3}
+.hero-copy .kicker{display:block;margin-bottom:26px}
+.hero h1{max-width:15ch}
+.hero .lead{margin:26px 0 0;max-width:54ch}
+.hero-quote{margin:30px 0 34px;padding:18px 0 18px 22px;border-left:2px solid var(--gold);max-width:520px}
+.hero-quote p{font-family:var(--display);font-size:1.45rem;line-height:1.25}
+.hero-quote small{display:block;color:var(--muted);font-size:.95rem;margin-top:6px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.hero-social{margin-top:26px;font-size:.86rem;color:var(--dim)}
+.hero-social a{color:var(--gold)}
+.hero-photo{position:relative;align-self:center;z-index:2;padding:0 0 40px}
+.hero-photo img{height:100%;width:auto;max-width:none;position:absolute;right:2%;bottom:0;-webkit-mask-image:radial-gradient(ellipse 62% 78% at 58% 38%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 62% 78% at 58% 38%,#000 58%,transparent 100%)}
+.hero-card{position:absolute;left:-10px;bottom:7vh;z-index:5;width:290px;padding:6px 0;background:rgba(12,12,11,.88);backdrop-filter:blur(8px)}
+.hero-card .hc-top{padding:12px 18px 10px;border-bottom:1px solid var(--line)}
+.hero-card .hc-top b{font-family:var(--display);font-weight:400;font-size:1.15rem;display:block}
+.hero-card .hc-top span{font-family:var(--tech);font-size:.62rem;letter-spacing:.2em;color:var(--gold)}
+.hero-card dl{padding:6px 18px 8px}
+.hero-card dl div{padding:9px 0;border-bottom:1px solid var(--line-soft)}
+.hero-card dl div:last-child{border:0}
+.hero-card dt{font-family:var(--display);font-size:1.02rem;line-height:1.2}
+.hero-card dd{font-size:.86rem;color:var(--muted);line-height:1.4}
+
+.plane-layer{position:absolute;inset:0;pointer-events:none;z-index:4;overflow:hidden}
+.plane-layer canvas{position:absolute;inset:0;width:100%;height:100%}
+#plane3d{opacity:0;transition:opacity 1.2s}
+.has3d #plane3d{opacity:1}
+
+.sound{position:fixed;right:18px;bottom:18px;z-index:80;display:flex;gap:6px}
+.sound button{padding:9px 13px;border-radius:2px;font-family:var(--tech);font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:rgba(9,9,9,.85);border:1px solid var(--line);color:var(--muted)}
+.sound button[aria-pressed="true"]{color:var(--gold-2);border-color:var(--gold)}
+
+/* --- marquee --- */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:#0c0c0b}
+.marquee-track{display:flex;width:max-content;animation:marq 52s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+.chip{display:flex;align-items:center;gap:12px;padding:20px 30px;border-right:1px solid var(--line-soft);white-space:nowrap;font-size:.92rem;color:var(--muted)}
+.chip b{font-family:var(--tech);font-weight:600;letter-spacing:.08em;color:var(--white);text-transform:uppercase;font-size:.8rem}
+.chip i{width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}
+
+/* --- sobre --- */
+.about{display:grid;grid-template-columns:.85fr 1.15fr;overflow:hidden}
+.about-media{position:relative;min-height:540px;border-right:1px solid var(--line);overflow:hidden}
+.about-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 20%;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.about:hover .about-media img{transform:scale(1.04)}
+.about-body{padding:clamp(28px,4.5vw,56px);display:flex;flex-direction:column;gap:20px}
+.about-body p{color:var(--muted)}
+.about-body strong{color:var(--white);font-weight:500}
+.creds{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:8px}
+.cred{padding:16px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cred strong{display:block;font-family:var(--display);font-weight:400;font-size:1.05rem;line-height:1.2}
+.cred span{font-size:.86rem;color:var(--dim);line-height:1.35;display:block;margin-top:4px}
+.conviction{margin-top:64px;padding:44px 48px;display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:start}
+.conviction p{font-family:var(--display);font-size:clamp(1.3rem,2vw,1.75rem);line-height:1.38}
+
+/* --- bento --- */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(220px,auto);grid-auto-flow:dense;gap:14px}
+.b-card{overflow:hidden;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;transition:border-color .4s,translate .5s cubic-bezier(.2,.8,.2,1)}
+.b-card:hover{border-color:var(--gold);translate:0 -4px}
+.b-card .n{font-family:var(--tech);font-size:.85rem;color:var(--gold);font-weight:600;letter-spacing:.1em}
+.b-card h3{margin-bottom:10px}
+.b-card p{color:var(--muted);font-size:.96rem}
+.b-a{grid-column:span 4;grid-row:span 2}
+.b-b,.b-c{grid-column:span 2}
+.b-d{grid-column:span 6;flex-direction:row;align-items:center}
+.b-a .bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.b-a .bg img{width:100%;height:100%;object-fit:cover;opacity:.45;filter:grayscale(.35) contrast(1.1);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.b-a:hover .bg img{transform:scale(1.05)}
+.b-a .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,9,9,.15),rgba(9,9,9,.94))}
+.b-a > *:not(.bg){position:relative}
+.b-a h3{font-size:clamp(1.8rem,2.8vw,2.4rem)}
+
+/* --- trajectory --- */
+.traj .h-scroll{display:flex;gap:16px;padding:0 32px;width:max-content;margin-top:10px}
+.stage{width:min(440px,80vw);flex-shrink:0;overflow:hidden;display:flex;flex-direction:column}
+.stage .ph{aspect-ratio:4/3;overflow:hidden;border-bottom:1px solid var(--line)}
+.stage .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.stage:hover .ph img{transform:scale(1.06)}
+.stage .tx{padding:22px 24px 26px}
+.stage .tx .kicker{display:block;margin-bottom:10px;font-size:.72rem}
+.stage.agro{border-color:rgba(169,185,138,.55)}
+.stage.agro .kicker{color:var(--sage)}
+.stage h3{font-family:var(--display);font-weight:400;font-size:1.25rem;line-height:1.25;margin-bottom:8px}
+.stage p{color:var(--muted);font-size:.97rem}
+.events{margin-top:90px;display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.ev-list{list-style:none;border-top:1px solid var(--line)}
+.ev-list li{display:grid;grid-template-columns:68px 1fr auto;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line-soft);transition:padding .4s}
+.ev-list li:hover{padding-left:8px}
+.ev-list img{width:68px;height:68px;object-fit:cover;border-radius:2px}
+.ev-list strong{font-family:var(--display);font-weight:400;font-size:1.08rem;display:block;line-height:1.25}
+.ev-list span{font-size:.85rem;color:var(--dim)}
+.ev-list em{font-style:normal;font-family:var(--tech);font-size:.68rem;letter-spacing:.16em;color:var(--dim)}
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.videos figure{overflow:hidden}
+.videos video{width:100%;aspect-ratio:16/10;object-fit:cover;background:#000;display:block}
+.videos figcaption{padding:12px 16px;font-size:.88rem;color:var(--muted)}
+
+/* --- books --- */
+.books{display:grid;grid-template-columns:1.3fr .7fr;gap:16px}
+.book{display:grid;grid-template-columns:auto 1fr;gap:38px;padding:38px;align-items:center}
+.book .cover{width:210px;aspect-ratio:2/3;overflow:hidden;border-radius:2px;box-shadow:24px 24px 50px -18px rgba(0,0,0,.9),0 0 0 1px var(--line);transform:perspective(900px) rotateY(-12deg);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.book:hover .cover{transform:perspective(900px) rotateY(0)}
+.book .cover img{width:100%;height:100%;object-fit:cover}
+.book h3{font-family:var(--display);font-weight:400;font-size:2rem;line-height:1.1;margin:12px 0}
+.book p{color:var(--muted);margin-bottom:12px}
+.book .sub{font-family:var(--display);font-size:1.15rem;color:var(--white)}
+.book .price{font-family:var(--display);font-size:1.7rem;margin:6px 0 18px}
+.book .price small{font-family:var(--sans);font-size:.85rem;color:var(--dim)}
+.book.small{grid-template-columns:1fr;gap:22px}
+.book.small .cover{width:100%;aspect-ratio:4/3;transform:none}
+
+/* --- big quote --- */
+.bigq{padding:110px 0;text-align:center;border-top:1px solid var(--line-soft)}
+.bigq .mark{font-family:var(--display);font-size:4rem;line-height:.5;display:block;margin-bottom:24px}
+.bigq p{font-family:var(--display);font-size:clamp(1.8rem,3.6vw,3rem);line-height:1.2;max-width:24ch;margin:0 auto}
+.bigq cite{display:block;margin-top:22px;font-style:normal;font-family:var(--tech);letter-spacing:.24em;font-size:.68rem;color:var(--gold)}
+
+/* --- liquid gold band --- */
+.band{position:relative;overflow:hidden;min-height:620px;display:flex;align-items:center;border-top:1px solid var(--line)}
+.band .shade{position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 50% 50%,rgba(9,9,9,.78),rgba(9,9,9,.9))}
+.band .content{position:relative;text-align:center;padding:120px 0}
+.band .kicker{color:var(--gold-2)}
+.band h2{font-family:var(--display);font-weight:400;font-size:clamp(2rem,4vw,3.6rem);line-height:1.12;max-width:22ch;margin:26px auto 0}
+.band h2 .w{opacity:.28}
+.band p{margin-top:26px;font-size:1.15rem;color:#f5f2eb}
+
+/* --- pains --- */
+.pains{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.pain-list{list-style:none;border-top:1px solid var(--line)}
+.pain-list li{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:20px 0;border-bottom:1px solid var(--line-soft);font-size:1.06rem}
+.pain-list li span{font-family:var(--tech);color:var(--gold);font-size:.8rem;padding-top:4px;letter-spacing:.1em}
+.verdict{margin-top:28px;padding:24px 26px;border-left:2px solid var(--gold);background:linear-gradient(90deg,rgba(200,164,93,.09),transparent)}
+.verdict p{font-family:var(--display);font-size:1.35rem;line-height:1.3}
+.qstack{display:flex;flex-direction:column;gap:12px}
+.qcard{padding:26px 28px}
+.qcard p{font-family:var(--display);font-size:1.38rem;line-height:1.3}
+.cost-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cost-card{padding:30px;overflow:hidden}
+.cost-card .n{font-family:var(--tech);font-size:.85rem;color:var(--gold);font-weight:600}
+.cost-card h3{margin:16px 0 8px}
+.cost-card p{color:var(--muted)}
+.cost-card .bar{position:absolute;left:0;bottom:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold),transparent)}
+.cost-foot{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:36px}
+.cost-foot p{font-family:var(--display);font-size:1.4rem;max-width:44ch}
+
+/* --- why + method --- */
+.why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-bottom:110px}
+.why p{color:var(--muted);margin-bottom:14px}
+.why .punch{font-family:var(--display);font-size:1.7rem;color:var(--white);line-height:1.25}
+.method{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.method-left .inner{display:flex;flex-direction:column;gap:22px}
+.alt-letters{display:flex;gap:6px;margin-top:6px}
+.alt-letters span{width:50px;height:58px;border:1px solid var(--line);border-radius:2px;display:grid;place-items:center;font-family:var(--display);font-size:1.7rem;color:var(--dim);transition:all .4s}
+.alt-letters span.on{color:#120d04;border-color:var(--gold);background-image:url(assets/ouro-texto.jpg);background-size:500% auto;background-position:30% 50%;box-shadow:0 0 28px rgba(200,164,93,.35)}
+.method-right{display:flex;flex-direction:column;gap:14px}
+.m-card{padding:32px;display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:start}
+.m-card .L{font-family:var(--display);font-size:4.2rem;line-height:.9}
+.m-card .step{font-family:var(--tech);font-size:.7rem;letter-spacing:.2em;color:var(--dim);text-transform:uppercase;margin-bottom:6px}
+.m-card h3{margin-bottom:6px}
+.m-card p{color:var(--muted)}
+.mq{margin-top:90px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mq blockquote{padding:28px;font-family:var(--display);font-size:1.28rem;line-height:1.32}
+
+/* --- testimonials --- */
+.vwrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.vstack{position:relative;height:560px}
+.vcard{position:absolute;left:0;right:0;top:50%;padding:26px;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .8s,filter .8s;cursor:pointer;background:var(--panel)}
+.vcard .row{display:grid;grid-template-columns:120px 1fr;gap:22px;align-items:start}
+.thumb{position:relative;width:120px;aspect-ratio:9/14;overflow:hidden;border-radius:2px;display:block}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;inset:0;display:grid;place-items:center}
+.play i{width:42px;height:42px;border:1px solid rgba(255,255,255,.6);background:rgba(9,9,9,.45);display:grid;place-items:center}
+.play i::after{content:"";border-left:11px solid var(--gold-2);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.vcard h4{font-family:var(--display);font-weight:400;font-size:1.3rem}
+.vcard .meta{font-family:var(--tech);font-size:.72rem;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;margin-bottom:12px}
+.vcard blockquote{font-family:var(--display);font-size:1.18rem;line-height:1.32;margin-bottom:12px}
+.vcard .ba{display:none;font-size:.88rem;color:var(--muted);gap:6px;flex-direction:column;margin-bottom:10px}
+.vcard.active .ba{display:flex}
+.vcard .ba b{color:var(--gold-2);font-weight:500}
+.vnav{display:flex;gap:8px;margin-top:26px}
+.vnav button{width:50px;height:50px;border:1px solid var(--line);border-radius:2px;display:grid;place-items:center;transition:border-color .3s,background .3s}
+.vnav button:hover{border-color:var(--gold);background:rgba(200,164,93,.08)}
+.shots{margin-top:100px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.shot{overflow:hidden;display:flex;flex-direction:column}
+.shot .im{aspect-ratio:3/4;overflow:hidden;background:#0d0d0c;border-bottom:1px solid var(--line)}
+.shot .im img{width:100%;height:100%;object-fit:contain;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.shot:hover .im img{transform:scale(1.04)}
+.shot .cap{padding:16px 18px}
+.shot .cap p{font-family:var(--display);font-size:1.05rem;line-height:1.3;margin-bottom:8px}
+.shot .cap span{font-size:.8rem;color:var(--dim)}
+.wall{margin-top:100px;columns:3 300px;column-gap:14px}
+.wq{break-inside:avoid;margin-bottom:14px;padding:26px}
+.wq p{font-size:1rem;line-height:1.6}
+.wq footer{margin-top:16px;display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid var(--line-soft)}
+.wq .av{width:34px;height:34px;border:1px solid var(--gold);border-radius:2px;display:grid;place-items:center;font-family:var(--display);font-size:.95rem;color:var(--gold-2)}
+.wq footer b{font-weight:500;display:block;font-size:.94rem}
+.wq footer span{font-size:.78rem;color:var(--dim)}
+.wq.feature{background:linear-gradient(180deg,rgba(200,164,93,.12),var(--panel));border-color:rgba(200,164,93,.5)}
+.wq.feature p{font-family:var(--display);font-size:1.25rem;line-height:1.38}
+.bubbles{display:flex;flex-direction:column;gap:5px;margin-bottom:12px}
+.bubbles span{align-self:flex-start;background:rgba(169,185,138,.1);border:1px solid rgba(169,185,138,.25);padding:6px 12px;border-radius:3px;font-size:.9rem}
+
+/* --- store --- */
+.store-q{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:64px}
+.store-q p{font-family:var(--display);font-size:1.2rem;line-height:1.32;padding-top:20px;border-top:1px solid var(--line)}
+.climb{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;align-items:end}
+.step{padding:24px 22px;display:flex;flex-direction:column;gap:12px;transition:translate .5s cubic-bezier(.2,.8,.2,1),border-color .4s}
+.step:hover{translate:0 -6px;border-color:var(--gold)}
+.step:nth-child(1){min-height:540px}.step:nth-child(2){min-height:580px}.step:nth-child(3){min-height:620px}.step:nth-child(4){min-height:660px}.step:nth-child(5){min-height:700px}
+.step .deg{font-family:var(--tech);font-size:.7rem;letter-spacing:.2em;color:var(--dim);text-transform:uppercase;display:flex;justify-content:space-between}
+.step .deg b{color:var(--gold)}
+.step h3{font-family:var(--display);font-weight:400;font-size:1.35rem;line-height:1.15}
+.step dl{font-size:.92rem;color:var(--muted);display:flex;flex-direction:column;gap:8px;flex:1}
+.step dt{font-family:var(--tech);color:var(--gold);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase}
+.step .pr{border-top:1px solid var(--line);padding-top:14px}
+.step .pr small{font-size:.74rem;color:var(--dim);display:block}
+.step .pr strong{font-family:var(--display);font-weight:400;font-size:1.6rem;display:block;line-height:1.2}
+.step .btn{width:100%;padding:12px 10px;font-size:.66rem}
+.step.hot{border-color:var(--gold);background:linear-gradient(180deg,rgba(200,164,93,.16),var(--panel))}
+.badge{position:absolute;top:-11px;left:22px;font-family:var(--tech);font-size:.6rem;letter-spacing:.16em;font-weight:700;padding:4px 10px;border-radius:2px;text-transform:uppercase;color:#120d04;background-image:url(assets/ouro-texto.jpg);background-size:400% auto}
+.diag{margin-top:48px;display:grid;grid-template-columns:auto 1fr auto;gap:34px;align-items:center;padding:34px 38px}
+.gauge{width:92px;height:92px;border-radius:50%;position:relative;background:conic-gradient(var(--gold) 0 72%,rgba(255,255,255,.06) 0)}
+.gauge::after{content:"10";position:absolute;inset:6px;border-radius:50%;background:var(--panel);display:grid;place-items:center;font-family:var(--display);font-size:1.6rem}
+.diag .act{text-align:right;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.diag .act strong{font-family:var(--display);font-weight:400;font-size:1.7rem}
+
+.lib{margin-top:110px}
+.tabs{display:flex;gap:0;flex-wrap:wrap;margin:28px 0;border:1px solid var(--line);width:max-content;max-width:100%}
+.tabs button{padding:11px 18px;font-family:var(--tech);font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-right:1px solid var(--line);transition:all .3s}
+.tabs button:last-child{border-right:0}
+.tabs button[aria-selected="true"]{background:var(--gold);color:#120d04}
+.lib-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.prod{display:flex;flex-direction:column;overflow:hidden;transition:translate .5s,border-color .4s}
+.prod:hover{translate:0 -4px;border-color:var(--gold)}
+.pcover{aspect-ratio:4/5;position:relative;padding:20px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;border-bottom:1px solid var(--line);background:#0b0b0a}
+.pcover::before{content:"";position:absolute;left:20px;right:20px;top:46px;height:1px;background:var(--gold);opacity:.5}
+.pcover::after{content:"";position:absolute;right:-30%;bottom:-30%;width:90%;height:70%;background-image:url(assets/ouro-liquido.jpg);background-size:cover;opacity:.22;transform:rotate(-14deg);transition:opacity .6s,transform 1s}
+.prod:hover .pcover::after{opacity:.4;transform:rotate(-10deg) scale(1.05)}
+.pcover.lb{background:#0e0b0c}
+.pcover.lb::after{filter:hue-rotate(-20deg) saturate(.8)}
+.pcover.course{background:#0d0c09}
+.pcover .brand{position:relative;z-index:1;font-family:var(--tech);font-size:.66rem;letter-spacing:.24em;color:var(--gold)}
+.pcover.lb .brand{color:#c98a95}
+.pcover h4{position:relative;z-index:1;font-family:var(--display);font-weight:400;font-size:1.55rem;line-height:1.05;text-transform:uppercase}
+.pcover .auth{position:relative;z-index:1;font-family:var(--tech);font-size:.64rem;letter-spacing:.24em;color:var(--dim)}
+.pbody{padding:18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.pbody .cat{font-family:var(--tech);font-size:.68rem;letter-spacing:.16em;color:var(--dim);text-transform:uppercase}
+.pbody h5{font-family:var(--display);font-weight:400;font-size:1.1rem;line-height:1.2}
+.pbody p{font-size:.9rem;color:var(--muted)}
+.pbody .who{color:var(--dim)}
+.pfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line-soft)}
+.pfoot strong{font-family:var(--display);font-weight:400;font-size:1.1rem}
+.pfoot small{display:block;font-size:.7rem;color:var(--dim)}
+.pfoot a{font-family:var(--tech);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+.lib-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-top:26px;color:var(--muted);font-size:.93rem}
+.lib-foot a.in{color:var(--gold)}
+.extras{margin-top:100px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.extra{padding:30px;display:flex;flex-direction:column;gap:12px}
+.extra h3{font-family:var(--display);font-weight:400;font-size:1.5rem}
+.extra p{font-size:.94rem;color:var(--muted)}
+.extra .pr{font-family:var(--display);font-size:1.45rem;margin-top:auto}
+.extra .pr small{display:block;font-family:var(--sans);font-size:.76rem;color:var(--dim)}
+.extra.rpg{border-color:rgba(169,185,138,.5);background:linear-gradient(180deg,rgba(169,185,138,.1),var(--panel))}
+.paybox{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.paybox div{padding:22px 26px}
+.paybox b{font-family:var(--tech);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:4px}
+.paybox span{font-size:.92rem;color:var(--muted)}
+.closer{margin-top:90px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.closer h3{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,2.6vw,2.2rem);max-width:24ch;line-height:1.15}
+
+/* --- brands --- */
+.brands{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.brand-card{padding:40px;display:flex;flex-direction:column;gap:20px}
+.brand-card h3{font-family:var(--display);font-weight:400;font-size:2.1rem}
+.brand-card ul{list-style:none;border-top:1px solid var(--line)}
+.brand-card li{padding:12px 0;border-bottom:1px solid var(--line-soft);color:var(--muted);display:flex;gap:14px;font-size:.93rem}
+.brand-card li b{color:var(--white);font-weight:500;min-width:110px}
+.brand-card li em{font-style:normal;font-family:var(--tech);color:var(--gold);font-size:.75rem;min-width:24px;padding-top:2px}
+.brand-card .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.brand-card.eco{border-color:rgba(168,67,90,.45);background:linear-gradient(180deg,rgba(74,15,28,.35),var(--panel))}
+
+/* --- talks --- */
+.talks{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.talk-list{list-style:none;counter-reset:t;border-top:1px solid var(--line)}
+.talk-list li{display:grid;grid-template-columns:50px 1fr;gap:14px;padding:19px 0;border-bottom:1px solid var(--line-soft);font-family:var(--display);font-size:1.2rem;line-height:1.3;transition:color .3s}
+.talk-list li:hover{color:var(--gold-2)}
+.talk-list li::before{counter-increment:t;content:"0" counter(t);font-family:var(--tech);font-size:.8rem;color:var(--gold);padding-top:4px}
+.talk-list li.agro::after{content:"Aviação agrícola";grid-column:2;font-family:var(--tech);font-size:.62rem;letter-spacing:.16em;color:var(--sage);text-transform:uppercase}
+.talk-media{position:relative;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line);border-radius:var(--r)}
+.talk-media img{width:100%;height:100%;object-fit:cover}
+.talk-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(9,9,9,.96))}
+.talk-media .cap{position:absolute;left:26px;right:26px;bottom:26px;z-index:2;font-family:var(--display);font-size:1.25rem;line-height:1.3}
+
+/* --- blog --- */
+.blog{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.post{padding:26px;display:flex;flex-direction:column;gap:16px;min-height:290px;transition:translate .5s,border-color .4s}
+.post:hover{translate:0 -4px;border-color:var(--gold)}
+.post h3{font-family:var(--display);font-weight:400;font-size:1.22rem;line-height:1.28;flex:1}
+.post .nx{font-size:.82rem;color:var(--dim);border-top:1px solid var(--line-soft);padding-top:12px}
+.podcast{margin-top:14px;display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;padding:22px}
+.podcast .pimg{width:210px;aspect-ratio:16/9;overflow:hidden;position:relative;border-radius:2px}
+.podcast .pimg img{width:100%;height:100%;object-fit:cover}
+.podcast h3{font-family:var(--display);font-weight:400;font-size:1.6rem}
+.podcast .links{display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+
+/* --- faq --- */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.faq details{border-bottom:1px solid var(--line-soft)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 0;display:flex;justify-content:space-between;gap:20px;font-family:var(--display);font-size:1.18rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--tech);color:var(--gold);font-size:1.3rem;line-height:1;transition:transform .35s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 22px;color:var(--muted);max-width:64ch}
+
+/* --- final --- */
+.final{position:relative;overflow:hidden;text-align:center;border-top:1px solid var(--line)}
+.final .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,9,9,.95),rgba(9,9,9,.78) 45%,rgba(9,9,9,.95))}
+.final .content{position:relative;padding:150px 0}
+.final h2{font-family:var(--display);font-weight:400;font-size:clamp(2.3rem,4.6vw,4.2rem);line-height:1.06;max-width:20ch;margin:24px auto 0}
+.final .q{display:block;margin:30px auto 38px;font-family:var(--display);font-size:clamp(1.2rem,1.8vw,1.55rem);max-width:40ch;color:#e8e2d4}
+.final-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact-info{padding:42px;display:flex;flex-direction:column;gap:20px}
+.contact-info .ch{border-top:1px solid var(--line)}
+.contact-info .ch a{padding:16px 0;border-bottom:1px solid var(--line-soft);display:flex;justify-content:space-between;transition:color .3s}
+.contact-info .ch a:hover{color:var(--gold)}
+.form{padding:42px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label{display:flex;flex-direction:column;gap:8px;font-family:var(--tech);font-size:.72rem;letter-spacing:.16em;color:var(--gold);text-transform:uppercase;font-weight:600}
+.form .full{grid-column:span 2}
+.form input,.form select{font:inherit;font-family:var(--sans);color:var(--white);background:#0b0b0a;border:1px solid var(--line-soft);border-radius:2px;padding:13px 14px;text-transform:none;letter-spacing:0;font-size:1rem;font-weight:400;transition:border-color .3s}
+.form input:focus,.form select:focus{outline:none;border-color:var(--gold)}
+.form select option{background:#111}
+.hp{position:absolute;left:-9999px}
+.form .btn{grid-column:span 2}
+
+footer.site{border-top:1px solid var(--line);padding:70px 0 34px}
+.foot-top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start}
+.foot-top .big{font-family:var(--display);font-size:clamp(2.4rem,6vw,5.4rem);line-height:.95}
+.foot-links{display:grid;grid-template-columns:repeat(2,auto);gap:10px 40px;font-family:var(--tech);font-size:.7rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.foot-links a:hover{color:var(--gold)}
+.foot-bot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:60px;padding-top:24px;border-top:1px solid var(--line-soft);font-family:var(--tech);font-size:.7rem;letter-spacing:.16em;color:var(--dim)}
+
+.rv{opacity:0;transform:translateY(36px)}
+.no-js .rv{opacity:1;transform:none}
+
+.print .nav{position:absolute}.print .hero{min-height:900px}.print .hero-photo .frame-img{height:780px}.print .sound{display:none}.print .rv{opacity:1;transform:none}
+@media (max-width:900px){.print .hero{min-height:0}.print .hero-photo{height:auto}}
+@media (max-width:1200px){
+  .nav-links{display:none}.menu-btn{display:flex}
+  .climb{grid-template-columns:repeat(3,1fr)}
+  .step:nth-child(n){min-height:auto}
+  .lib-grid{grid-template-columns:repeat(3,1fr)}
+  .blog,.shots{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  .wrap{padding:0 20px}
+  .frame{grid-template-columns:minmax(0,1fr);gap:18px}
+  .frame>*,.frame>*>*,.books>*,.about>*,.pains>*,.vwrap>*,.brands>*,.talks>*,.faq>*,.contact>*,.events>*,.method>*,.why>*{min-width:0}
+  .rail .inner{position:static;display:flex;gap:12px;align-items:baseline}
+  .rail .lbl{margin:0}
+  .hero{padding-top:96px}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-copy{padding-bottom:0}
+  .hero-photo{height:620px;margin:0 -20px}
+  .hero-photo img{right:auto;left:50%;translate:-50% 0;-webkit-mask-image:linear-gradient(to top,transparent 0%,#000 30%);mask-image:linear-gradient(to top,transparent 0%,#000 30%)}
+  .hero-card{left:20px;right:20px;width:auto;bottom:24px}
+  .about,.pains,.method,.why,.events,.books,.vwrap,.brands,.talks,.faq,.contact,.conviction{grid-template-columns:1fr}
+  .conviction{gap:14px;padding:30px}
+  .about-media{min-height:380px;border-right:0;border-bottom:1px solid var(--line)}
+  .creds{grid-template-columns:1fr 1fr}
+  .bento{grid-template-columns:1fr}
+  .b-a,.b-b,.b-c,.b-d{grid-column:span 1;grid-row:span 1}
+  .b-a{min-height:420px}
+  .b-d{flex-direction:column;align-items:flex-start}
+  .cost-grid,.mq,.store-q,.extras,.paybox{grid-template-columns:1fr}
+  .climb{grid-template-columns:1fr}
+  .lib-grid{grid-template-columns:repeat(2,1fr)}
+  .blog,.videos{grid-template-columns:1fr}
+  .book{grid-template-columns:1fr}
+  .book .cover{width:170px}
+  .diag,.podcast{grid-template-columns:1fr}
+  .diag .act,.podcast .links{align-items:flex-start;text-align:left}
+  .podcast .pimg{width:100%}
+  .vstack{height:640px}
+  .form{grid-template-columns:1fr;padding:26px}
+  .form .full,.form .btn{grid-column:span 1}
+  .m-card{grid-template-columns:1fr;gap:6px;padding:26px}
+  .nav-cta .btn-line{display:none}
+  .sound{left:12px;right:auto;bottom:12px}
+  .sound #flyBtn{display:none}
+  .sound button{padding:6px 9px;font-size:.58rem;opacity:.85}
+  .tabs{width:100%}
+  .tabs button{flex:1 1 50%;border-bottom:1px solid var(--line)}
+}
+@media (max-width:520px){
+  .lib-grid,.shots{grid-template-columns:1fr}
+  .pcover{aspect-ratio:16/9}
+  .vcard .row{grid-template-columns:1fr}
+  .thumb{width:100%;aspect-ratio:16/10}
+  .logo-txt{display:none}
+  .creds{grid-template-columns:1fr}
+}
+
+/* --- mobile hero: editorial, photo first --- */
+@media (max-width:900px){
+  .hero{padding:86px 0 0;min-height:0;background:var(--bg)}
+  .hero .field,.hero .horizon{display:none}
+  .hero-grid{display:flex;flex-direction:column;gap:0}
+  .hero-photo{order:3;height:auto;margin:22px 0 0;align-self:stretch}
+  .hero-photo .frame-img{position:relative;aspect-ratio:4/5;overflow:hidden;border:1px solid var(--line);border-radius:2px;background:#000}
+  .hero-photo img{position:absolute;inset:0;width:100%;height:100%;max-width:100%;object-fit:cover;object-position:50% 12%;left:0;right:0;translate:none;-webkit-mask-image:linear-gradient(to top,transparent 0%,#000 28%);mask-image:linear-gradient(to top,transparent 0%,#000 28%)}
+  .hero-photo .plate{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;z-index:2}
+  .hero-photo .plate b{font-family:var(--display);font-weight:400;font-size:1.5rem;line-height:1}
+  .hero-photo .plate span{font-family:var(--tech);font-size:.66rem;letter-spacing:.18em;color:var(--gold);text-align:right;line-height:1.5}
+  .hero-card{position:static;width:auto;margin:0;padding:0;background:transparent;backdrop-filter:none;border:0;border-bottom:1px solid var(--line)}
+  .hero-card::before,.hero-card::after{display:none}
+  .hero-card .hc-top{display:none}
+  .hero-card dl{display:grid;grid-template-columns:1fr 1fr;padding:0}
+  .hero-card dl div{padding:14px 12px 14px 0;border-bottom:1px solid var(--line-soft)}
+  .hero-card dl div:nth-child(odd){padding-right:14px;border-right:1px solid var(--line-soft)}
+  .hero-card dl div:nth-child(even){padding-left:14px}
+  .hero-card dl div:nth-last-child(-n+2){border-bottom:0}
+  .hero-card dt{font-size:1rem}
+  .hero-card dd{font-size:.8rem}
+  .hero-copy{display:contents}
+  .hero-copy>.kicker{order:1;margin-top:18px}
+  .hero h1{order:2}
+  .hero .lead{order:4}
+  .hero-copy .kicker{margin-bottom:14px;font-size:.7rem;letter-spacing:.18em}
+  .hero h1{font-size:clamp(2.05rem,9.4vw,2.6rem);line-height:1.06;max-width:none}
+  .hero .lead{font-size:1rem;margin-top:20px}
+  .hero-actions{order:5;margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+  .hero-actions .btn{padding:14px 8px;font-size:.64rem;letter-spacing:.08em;white-space:normal;text-align:center;line-height:1.3}
+  .hero-actions .btn-gold{grid-column:1/-1}
+  .hero-quote{order:6;margin:28px 0 0;padding:14px 0 14px 16px}
+  .hero-quote p{font-size:1.2rem}
+  .hero-social{order:7;margin:18px 0 44px}
+}
+@media (min-width:901px){
+  .hero-photo .plate{padding:26px 28px}
+  .hero-photo .plate b{font-size:2rem}
+  .hero-photo .plate span{font-size:.74rem}
+  .hero-grid>.hero-photo>.hero-card{display:none}
+  .hero-photo .frame-img{position:relative;height:min(76vh,760px);min-height:560px;overflow:hidden;border:1px solid var(--line);border-radius:2px;background:#000}
+  .hero-photo .frame-img img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 14%;-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.35) 0%,#000 30%);mask-image:linear-gradient(to top,rgba(0,0,0,.35) 0%,#000 30%)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body class="no-js">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<nav class="nav" aria-label="Principal">
+  <div class="wrap">
+    <a href="#inicio" class="logo" aria-label="Letícia Brasil, início"><span class="logo-box lg">LB</span><span class="logo-txt">LETÍCIA<span>BRASIL</span></span></a>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#trajetoria">Trajetória</a></li>
+      <li><a href="#livros">Livros</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#loja">Mentorias</a></li>
+      <li><a href="#biblioteca">Biblioteca</a></li>
+      <li><a href="#ecossistema">LB Ecosystem</a></li>
+      <li><a href="#palestras">Palestras</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="https://leticiabrasiloficial.com/jogo-rpg/">Jogo RPG</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-line" href="#loja">Quero começar</a>
+      <a class="btn btn-gold" href="https://leticiabrasiloficial.com/area-de-membros/">Área de Membros</a>
+      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mmenu">
+  <a href="#sobre">Sobre</a><a href="#trajetoria">Trajetória</a><a href="#livros">Livros</a><a href="#depoimentos">Depoimentos</a><a href="#loja">Mentorias</a><a href="#biblioteca">Biblioteca</a><a href="#ecossistema">LB Ecosystem</a><a href="#palestras">Palestras</a><a href="#blog">Blog</a><a href="https://leticiabrasiloficial.com/jogo-rpg/">Jogo RPG</a><a href="#loja">Quero começar</a><a href="#contato">Contato</a>
+</div>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<header class="hero" id="inicio">
+  <div class="field" aria-hidden="true"><div class="field-plane"></div></div>
+  <div class="horizon lg-rule" aria-hidden="true"></div>
+  <div class="plane-layer" aria-hidden="true">
+    <canvas id="spray"></canvas>
+    <canvas id="plane3d"></canvas>
+  </div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="kicker">Letícia Brasil · CEO · Executiva · Palestrante · Mentora</span>
+        <h1 class="h1">Única mulher Founder na <span class="lg">aviação, na manutenção e na liderança.</span></h1>
+        <p class="lead">Co-founder e CEO da ANX Aviation Service e fundadora da LB Ecosystem. Desenvolvo profissionais respeitados, estratégicos e com voz ativa. Gestão com método e margem zero para erro.</p>
+        <div class="hero-quote">
+          <p>“Você já sabe voar. O que falta é decolar.”</p>
+          <small>Ninguém decola esperando a turbulência passar. Decola com método.</small>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#contato">Contratar meu trabalho <span class="arrow">↗</span></a>
+          <a class="btn btn-line" href="#trajetoria">Conheça minha trajetória <span class="arrow">↓</span></a>
+          <a class="btn btn-ghost" href="#loja">Mentorias e livro <span class="arrow">↗</span></a>
+        </div>
+        <p class="hero-social">CEO do <a href="https://www.instagram.com/lbecosystem/" target="_blank" rel="noopener">@lbecosystem</a> e da <a href="https://www.instagram.com/anxaviationservice/" target="_blank" rel="noopener">@anxaviationservice</a> · Brasil</p>
+      </div>
+      <div class="hero-photo">
+        <div class="frame-img">
+          <img src="https://leticiabrasiloficial.com/assets/leticia-brasil-principal.jpg" alt="Letícia Brasil sorrindo, de blazer preto com broche de avião na lapela" fetchpriority="high">
+          <div class="plate"><b>Letícia Brasil</b><span>CEO · ANX Aviation<br>Desde 1998</span></div>
+        </div>
+
+        <div class="hero-card panel corner">
+          <div class="hc-top"><b>Letícia Brasil</b><span>CEO · EXECUTIVA · PALESTRANTE · MENTORA</span></div>
+          <dl>
+            <div><dt>Desde 1998</dt><dd>na aviação</dd></div>
+            <div><dt>Única mulher Founder</dt><dd>na aviação brasileira: manutenção, gestão e liderança</dd></div>
+            <div><dt>Auditora Líder</dt><dd>Bureau Veritas desde 2004 · ISO 9001 e ISO 14001</dd></div>
+            <div><dt>Autora e coautora</dt><dd>Nas Asas de uma Mulher · Mulheres Iluminadas</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-label="Credenciais">
+  <div class="marquee-track">
+    <div class="chip"><i></i><b>ANX Aviation Service</b> Co-founder &amp; CEO</div>
+    <div class="chip"><i></i><b>Bureau Veritas</b> Auditora Líder desde 2004</div>
+    <div class="chip"><i></i><b>ISO 9001 · ISO 14001</b></div>
+    <div class="chip"><i></i><b>LB Ecosystem</b> Fundadora</div>
+    <div class="chip"><i></i><b>Engenheira Mecânica</b></div>
+    <div class="chip"><i></i><b>Escola Voemais</b> Aviação agrícola</div>
+    <div class="chip"><i></i><b>Safety Day FLN</b> Palestrante oficial</div>
+    <div class="chip"><i></i><b>AeroWeek 2025</b></div>
+    <div class="chip"><i></i><b>Flytech</b> 1º Congresso de Manutenção</div>
+    <div class="chip"><i></i><b>ANX Aviation Service</b> Co-founder &amp; CEO</div>
+    <div class="chip"><i></i><b>Bureau Veritas</b> Auditora Líder desde 2004</div>
+    <div class="chip"><i></i><b>ISO 9001 · ISO 14001</b></div>
+    <div class="chip"><i></i><b>LB Ecosystem</b> Fundadora</div>
+    <div class="chip"><i></i><b>Engenheira Mecânica</b></div>
+    <div class="chip"><i></i><b>Escola Voemais</b> Aviação agrícola</div>
+    <div class="chip"><i></i><b>Safety Day FLN</b> Palestrante oficial</div>
+    <div class="chip"><i></i><b>AeroWeek 2025</b></div>
+    <div class="chip"><i></i><b>Flytech</b> 1º Congresso de Manutenção</div>
+  </div>
+</div>
+
+<!-- 01 SOBRE -->
+<section class="section" id="sobre">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">01</span><span class="lbl">— Sobre mim</span></div></aside>
+    <div>
+      <div class="head">
+        <span class="kicker">Experiência que se transforma em direção</span>
+        <h2 class="h2">Uma visão de negócios construída em um dos <span class="lg">ambientes mais exigentes do mundo.</span></h2>
+      </div>
+      <article class="about panel corner rv">
+        <div class="about-media"><img src="https://leticiabrasiloficial.com/assets/anx-rosto-de-mulher.jpg" alt="Letícia Xavier, CEO da ANX Aviation: competência não tem gênero, mas o futuro da aviação tem rosto de mulher" loading="lazy"></div>
+        <div class="about-body">
+          <p>Entrei na aviação em 1998, em um setor dominado por homens, e aprendi cedo que, na manutenção aeronáutica, não existe margem para falhas. Foi nesse ambiente que me tornei <strong>Co-founder e CEO da ANX Aviation Service</strong>, empresa de manutenção de motores aeronáuticos com atuação nacional e internacional e atendimento 100% em campo e remoto.</p>
+          <p>Sou engenheira mecânica, pós-graduada em Psicanálise e Comportamento Humano e Auditora Líder pelo Bureau Veritas desde 2004 em ISO 9001 e ISO 14001. Fundei a LB Ecosystem, sou autora de <em>Nas Asas de uma Mulher</em> e coautora de <em>Mulheres Iluminadas</em>. Hoje, uso essa mesma postura para preparar pessoas e líderes que querem fazer diferença.</p>
+          <div class="creds">
+            <div class="cred"><strong>Desde 1998</strong><span>Na aviação</span></div>
+            <div class="cred"><strong>Co-founder &amp; CEO</strong><span>ANX Aviation Service</span></div>
+            <div class="cred"><strong>Auditora Líder</strong><span>Bureau Veritas · ISO 9001 e 14001</span></div>
+            <div class="cred"><strong>Fundadora</strong><span>LB Ecosystem</span></div>
+            <div class="cred"><strong>Engenheira Mecânica</strong><span>Pós em Psicanálise e Comportamento Humano</span></div>
+            <div class="cred"><strong>Autora</strong><span>Nas Asas de uma Mulher · coautora de Mulheres Iluminadas</span></div>
+          </div>
+        </div>
+      </article>
+      <div class="conviction panel rv">
+        <span class="kicker">Minha convicção</span>
+        <p>Na aviação, na manutenção, na gestão e na liderança, <span class="lg">não existe margem para falhas.</span> Cada detalhe importa. Cada decisão carrega peso. Foi nesse ambiente que construí minha postura: clareza, responsabilidade e coragem para decidir.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 ATUACAO -->
+<section class="section" id="atuacao">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">02</span><span class="lbl">— Atuação</span></div></aside>
+    <div>
+      <div class="head">
+        <span class="kicker">Estratégia aplicada à realidade</span>
+        <h2 class="h2">Frentes que conectam <span class="lg">pessoas, gestão e resultado.</span></h2>
+      </div>
+      <div class="bento">
+        <a class="b-card panel b-a rv" href="https://www.instagram.com/anxaviationservice/" target="_blank" rel="noopener">
+          <div class="bg"><img src="https://leticiabrasiloficial.com/assets/instrutora-fator-humano-manutencao.jpg" alt="" loading="lazy"></div>
+          <span class="n">01</span>
+          <div><h3 class="h3">Aviação &amp; Gestão Técnica</h3><p>CEO da ANX Aviation Service: manutenção de motores aeronáuticos, com atuação nacional e internacional e atendimento 100% em campo e remoto.</p><p style="margin-top:16px"><span class="tlink">Conhecer a ANX ↗</span></p></div>
+        </a>
+        <a class="b-card panel b-b rv" href="#contato"><span class="n">02</span><div><h3 class="h3">Qualidade &amp; Auditoria</h3><p>Auditora Líder pelo Bureau Veritas desde 2004 em ISO 9001 e ISO 14001. Rigor operacional, padrão e responsabilidade.</p><p style="margin-top:14px"><span class="tlink">Falar sobre esta frente ↗</span></p></div></a>
+        <a class="b-card panel b-c rv" href="#trajetoria"><span class="n">03</span><div><h3 class="h3">Palestras &amp; Formação</h3><p>Palcos, universidades, escolas de aviação e treinamentos empresariais, incluindo Fatores Humanos.</p><p style="margin-top:14px"><span class="tlink">Ver trajetória ↗</span></p></div></a>
+        <a class="b-card panel b-d rv" href="#loja"><span class="n">04</span><div style="flex:1;max-width:62ch"><h3 class="h3">Liderança &amp; Desenvolvimento</h3><p>Mentorias e a LB Ecosystem para profissionais e mulheres que querem liderar com clareza e voz ativa.</p></div><span class="btn btn-line">Conhecer as mentorias <span class="arrow">↗</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 TRAJETORIA -->
+<section class="section traj" id="trajetoria">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">03</span><span class="lbl">— Trajetória</span></div></aside>
+    <div class="head" style="margin-bottom:40px">
+      <span class="kicker">Palcos, salas de aula e formação</span>
+      <h2 class="h2">Conhecimento que já foi para o <span class="lg">palco e para a sala de aula.</span></h2>
+      <p class="lead">Painéis, palestras em universidades e escolas de aviação, treinamentos empresariais e a formação de novos profissionais da manutenção aeronáutica.</p>
+    </div>
+  </div>
+  <div class="h-scroll" id="hScroll">
+    <article class="stage panel agro"><div class="ph"><img src="https://leticiabrasiloficial.com/assets/aula-voemais-aviacao-agricola.jpg" alt="Letícia Brasil apresentando Qualificação Profissional para a Aviação Agrícola na Escola Voemais" loading="lazy"></div><div class="tx"><span class="kicker">Aviação agrícola</span><h3>Escola Voemais Aeronáutica</h3><p>Qualificação profissional para a aviação agrícola, com foco no agronegócio.</p></div></article>
+    <article class="stage panel"><div class="ph"><img src="https://leticiabrasiloficial.com/assets/palco-painel-mercado-aviacao.jpg" alt="Letícia Brasil no palco durante o painel O mercado da aviação" loading="lazy"></div><div class="tx"><span class="kicker">Painel</span><h3>“O mercado da aviação: oportunidades e novos horizontes”</h3><p>Como CEO da ANX Aviation Service, falando sobre o aumento do número de mulheres na manutenção aeronáutica.</p></div></article>
+    <article class="stage panel"><div class="ph"><img src="https://leticiabrasiloficial.com/assets/palestra-safety-day-fln.jpg" alt="Letícia Brasil durante a palestra no Safety Day FLN" loading="lazy"></div><div class="tx"><span class="kicker">Safety Day FLN · palestrante oficial</span><h3>“Segurança e sustentabilidade: dois lados da mesma turbina que move a aviação”</h3><p>No Auditório Visitor Center do Zurich Airport.</p></div></article>
+    <article class="stage panel"><div class="ph"><img src="https://leticiabrasiloficial.com/assets/instrutora-fator-humano-manutencao.jpg" alt="Letícia Brasil ministrando treinamento sobre Fatores Humanos" loading="lazy"></div><div class="tx"><span class="kicker">Treinamento empresarial</span><h3>Fatores Humanos</h3><p>Treinamento ministrado por Letícia Brasil para a equipe de uma empresa.</p></div></article>
+    <article class="stage panel"><div class="ph"><img src="https://leticiabrasiloficial.com/assets/palestra-puc-goias.jpg" alt="Letícia Brasil palestrando no auditório da PUC Goiás" loading="lazy"></div><div class="tx"><span class="kicker">Universidade</span><h3>Palestra na PUC Goiás</h3><p>Pontifícia Universidade Católica de Goiás.</p></div></article>
+  </div>
+  <div class="wrap">
+    <div class="events">
+      <div>
+        <span class="kicker">Vídeos</span>
+        <div class="videos">
+          <figure class="panel"><video src="https://leticiabrasiloficial.com/assets/video-simposio-ciencias-aeronauticas.mp4" controls preload="metadata" playsinline></video><figcaption>Simpósio de Ciências Aeronáuticas</figcaption></figure>
+          <figure class="panel"><video src="https://leticiabrasiloficial.com/assets/video-podcast-voemais.mp4" controls preload="metadata" playsinline></video><figcaption>Podcast da Voemais Aeronáutica</figcaption></figure>
+        </div>
+      </div>
+      <div>
+        <span class="kicker" style="display:block;margin-bottom:18px">Eventos em que fui palestrante</span>
+        <ul class="ev-list">
+          <li class="rv"><img src="https://leticiabrasiloficial.com/assets/evento-flytech-congresso.jpg" alt="Cartaz do 1º Congresso de Manutenção Aeronáutica Flytech" loading="lazy"><div><strong>1º Congresso de Manutenção Aeronáutica</strong><span>Flytech · palestrante</span></div><em>CONGRESSO</em></li>
+          <li class="rv"><img src="https://leticiabrasiloficial.com/assets/evento-safety-day-fln.jpg" alt="Cartaz do Safety Day FLN" loading="lazy"><div><strong>Safety Day FLN</strong><span>Palestrante oficial · Zurich Airport</span></div><em>SEGURANÇA</em></li>
+          <li class="rv"><img src="https://leticiabrasiloficial.com/assets/evento-aeroweek-2025.jpg" alt="Cartaz da AeroWeek 2025" loading="lazy"><div><strong>AeroWeek 2025</strong><span>“Mudando a rota: o impacto das mulheres no futuro da aviação”</span></div><em>2025</em></li>
+          <li class="rv"><img src="https://leticiabrasiloficial.com/assets/evento-voemais-aviacao-agricola.jpg" alt="Cartaz da palestra sobre aviação agrícola na Voemais" loading="lazy"><div><strong>Escola Voemais Aeronáutica</strong><span>Qualificação profissional para a aviação agrícola</span></div><em style="color:var(--sage)">AGRO</em></li>
+          <li class="rv"><img src="https://leticiabrasiloficial.com/assets/evento-mentor-club.jpg" alt="Cartaz do Mentor Club Experience" loading="lazy"><div><strong>Mentor Club Experience</strong><span>Carreira, liderança, negócios e desenvolvimento · Brasília</span></div><em>BRASÍLIA</em></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 LIVROS -->
+<section class="section" id="livros">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">04</span><span class="lbl">— Livros</span></div></aside>
+    <div>
+      <div class="head">
+        <span class="kicker">Autora e coautora</span>
+        <h2 class="h2">Histórias reais de coragem, <span class="lg">em livro.</span></h2>
+      </div>
+      <div class="books">
+        <article class="book panel corner rv">
+          <div class="cover"><img src="https://leticiabrasiloficial.com/assets/livro-nas-asas-de-uma-mulher.jpg" alt="Capa do livro Nas Asas de uma Mulher" loading="lazy"></div>
+          <div>
+            <span class="kicker">Autora · E-book disponível</span>
+            <h3>Nas Asas de uma Mulher</h3>
+            <p class="sub">Uma história real de coragem, resistência e transformação.</p>
+            <p>Da infância simples, com chão de terra batida e fogão a lenha, à construção de uma empresa em um dos setores mais exigentes e predominantemente masculinos do mundo: a aviação. Um livro sobre identidade, propósito, fé e coragem para assumir o comando da própria vida.</p>
+            <div class="price">R$ 49,90 <small>· Pix R$ 47,41</small></div>
+            <a class="btn btn-gold" href="#loja">Comprar e-book · R$ 49,90 <span class="arrow">↗</span></a>
+          </div>
+        </article>
+        <article class="book small panel rv">
+          <div class="cover"><img src="https://leticiabrasiloficial.com/assets/mulheres-iluminadas-convite.jpg" alt="Convite de lançamento do livro Mulheres Iluminadas" loading="lazy"></div>
+          <div>
+            <span class="kicker">Coautora · Lançamento</span>
+            <h3>Mulheres Iluminadas</h3>
+            <p class="sub">Iluminando caminhos, transformando destinos.</p>
+            <p>Coautora do livro Mulheres Iluminadas, lançado no Hotel Bonaparte, em Brasília.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="bigq">
+  <div class="wrap">
+    <span class="mark lg">“</span>
+    <p>O manche comanda o voo, mas é o conhecimento que <span class="lg">mantém você no ar.</span></p>
+    <cite>LETÍCIA BRASIL</cite>
+  </div>
+</div>
+
+<!-- LIQUID BAND -->
+<section class="band" id="manifesto">
+  <canvas class="liquid" data-liquid></canvas>
+  <div class="shade"></div>
+  <div class="wrap content">
+    <span class="kicker">Agora, vamos falar de você</span>
+    <h2 id="revealText">Tudo o que construí na aviação desde 1998, eu transformei em método para quem quer aprender a comandar.</h2>
+    <p>Aprender a comandar. Decidir sem medo. Ter voz ativa, mesmo quando o ambiente não foi feito para você.</p>
+  </div>
+</section>
+
+<!-- 05 VOCE -->
+<section class="section" id="voce">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">05</span><span class="lbl">— Você se reconhece?</span></div></aside>
+    <div>
+      <div class="head">
+        <span class="kicker">Você se reconhece nisso?</span>
+        <h2 class="h2">Você já carrega grandes responsabilidades. <span class="lg">Mas ainda trava na hora de comandar.</span></h2>
+      </div>
+      <div class="pains">
+        <div>
+          <ul class="pain-list">
+            <li class="rv"><span>01</span>Você sabe o que precisa ser feito, mas trava na hora de decidir.</li>
+            <li class="rv"><span>02</span>Você tem preparo, mas não consegue se posicionar.</li>
+            <li class="rv"><span>03</span>Você tem medo de falar. Quando fala, sente que não é levada a sério.</li>
+            <li class="rv"><span>04</span>Você é ignorada em reuniões, e a sua ideia só ganha valor na boca de outra pessoa.</li>
+            <li class="rv"><span>05</span>Você vê oportunidades irem para quem fala mais alto, não para quem sabe mais.</li>
+          </ul>
+          <div class="verdict rv"><p>Isso não é falta de competência. É falta de comando. <span class="lg">E comando se aprende.</span></p></div>
+        </div>
+        <div class="qstack">
+          <div class="qcard panel rv"><p>“Você não está no chão por falta de capacidade. Está no chão porque ninguém te ensinou a comandar o voo.”</p></div>
+          <div class="qcard panel rv"><p>“Cada decisão adiada é um voo cancelado, e outra pessoa decola no seu lugar.”</p></div>
+          <div class="qcard panel rv"><p>“Quem vive apagando incêndio no solo nunca aprende a voar em altitude de cruzeiro.”</p></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+            <a class="btn btn-gold" href="#loja">Quero aprender a comandar <span class="arrow">↗</span></a>
+            <a class="btn btn-line" href="#livros">Começar pelo livro · R$ 49,90</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 CUSTO -->
+<section class="section" id="custo">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">06</span><span class="lbl">— O custo de esperar</span></div></aside>
+    <div>
+      <div class="head">
+        <span class="kicker">O custo de esperar</span>
+        <h2 class="h2">Cada dia sem decidir é mais um dia sendo vista como quem executa, <span class="lg">não como quem comanda.</span></h2>
+      </div>
+      <div class="cost-grid">
+        <div class="cost-card panel rv"><span class="n">01</span><h3 class="h3">Uma promoção</h3><p>Cada mês adiado é uma promoção que vai para quem se posicionou antes de você.</p><span class="bar"></span></div>
+        <div class="cost-card panel rv"><span class="n">02</span><h3 class="h3">Um cliente</h3><p>Cada mês adiado é um cliente que fecha com quem falou com mais segurança.</p><span class="bar"></span></div>
+        <div class="cost-card panel rv"><span class="n">03</span><h3 class="h3">Uma decisão</h3><p>Cada mês adiado é uma decisão que alguém toma no seu lugar.</p><span class="bar"></span></div>
+      </div>
+      <div class="cost-foot">
+        <p>Esperar o “momento certo” também é uma decisão. <span class="lg">É a que custa mais caro.</span></p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn btn-gold" href="#loja">Quero decidir agora <span class="arrow">↗</span></a>
+          <a class="btn btn-line" href="#livros">Quero o livro por R$ 49,90</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 POR QUE EU + METODO -->
+<section class="section" id="metodo">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">07</span><span class="lbl">— Por que eu</span></div></aside>
+    <div>
+      <div class="why">
+        <div class="head" style="margin:0">
+          <span class="kicker">Por que só eu resolvo isso</span>
+          <h2 class="h2">Ninguém mais ensina liderança com o <span class="lg">método da aviação.</span></h2>
+        </div>
+        <div class="rv">
+          <p>Na manutenção aeronáutica não existe margem para falhas. Cada detalhe importa e cada decisão carrega peso. Foi nesse ambiente, um dos mais exigentes e predominantemente masculinos do mundo, que me tornei Co-founder e CEO da ANX Aviation Service: manutenção de motores aeronáuticos, com atuação nacional e internacional e atendimento 100% em campo e remoto.</p>
+          <p>Sou engenheira mecânica, pós-graduada em Psicanálise e Comportamento Humano e Auditora Líder pelo Bureau Veritas desde 2004 em ISO 9001 e ISO 14001. Fundei a LB Ecosystem e escrevi Nas Asas de uma Mulher.</p>
+          <p class="punch">Eu não ensino teoria. Ensino o que pratico todos os dias.</p>
+        </div>
+      </div>
+      <div class="method">
+        <div class="method-left" id="methodLeft">
+          <div class="inner">
+            <span class="kicker">Método Altitude</span>
+            <h2 class="h2">O que a aviação me ensinou, <span class="lg">organizado em um método.</span></h2>
+            <p class="lead">O Método Altitude une cinco frentes que normalmente são ensinadas separadas. Na prática, uma líder precisa de todas ao mesmo tempo.</p>
+            <div class="alt-letters" id="altLetters" aria-hidden="true"><span>A</span><span>L</span><span>T</span><span>I</span><span>T</span></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px">
+              <a class="btn btn-gold" href="#loja">Quero a Mentoria ALTITUDE <span class="arrow">↗</span></a>
+              <a class="btn btn-line" href="#loja">Ver todos os produtos</a>
+            </div>
+          </div>
+        </div>
+        <div class="method-right">
+          <div class="m-card panel"><span class="L lg">A</span><div><div class="step">Frente 1</div><h3 class="h3">Gestão estratégica</h3><p>Direção clara, prioridades definidas e decisões que se sustentam.</p></div></div>
+          <div class="m-card panel"><span class="L lg">L</span><div><div class="step">Frente 2</div><h3 class="h3">Qualidade</h3><p>Padrão, método e margem zero para falhas, como na aviação.</p></div></div>
+          <div class="m-card panel"><span class="L lg">T</span><div><div class="step">Frente 3</div><h3 class="h3">Fatores humanos</h3><p>Como pessoas erram, acertam e decidem sob pressão.</p></div></div>
+          <div class="m-card panel"><span class="L lg">I</span><div><div class="step">Frente 4</div><h3 class="h3">Inteligência emocional</h3><p>Medo e pressão sob controle, para decidir com clareza.</p></div></div>
+          <div class="m-card panel"><span class="L lg">T</span><div><div class="step">Frente 5</div><h3 class="h3">Comportamento</h3><p>Postura, posicionamento e voz ativa em qualquer ambiente.</p></div></div>
+        </div>
+      </div>
+      <div class="mq">
+        <blockquote class="panel rv">“Na aviação, ninguém decide no improviso. Existe checklist, existe rota, existe torre. Na sua liderança, também pode existir.”</blockquote>
+        <blockquote class="panel rv">“Comando não é gritar mais alto. É saber exatamente para onde o avião vai, e sustentar a rota.”</blockquote>
+        <blockquote class="panel rv">“Altitude não é sorte. É método, treino e decisão.”</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="bigq">
+  <div class="wrap">
+    <span class="mark lg">“</span>
+    <p>Aprender a comandar. Decidir sem medo. Ter voz ativa, <span class="lg">mesmo quando o ambiente não foi feito para você.</span></p>
+    <cite>LETÍCIA BRASIL</cite>
+  </div>
+</div>
+
+<!-- 08 DEPOIMENTOS -->
+<section class="section" id="depoimentos">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">08</span><span class="lbl">— Depoimentos</span></div></aside>
+    <div>
+      <div class="vwrap">
+        <div>
+          <div class="head" style="margin-bottom:20px">
+            <span class="kicker">Quem decolou · depoimentos reais</span>
+            <h2 class="h2">Quem já passou por aqui, <span class="lg">hoje comanda.</span></h2>
+            <p class="lead">Bem-vindo, bem-vinda ao Quem Decolou. Aqui eu não conto teoria. Eu mostro pessoas reais, que decidiram, fizeram o trabalho e decolaram.</p>
+          </div>
+          <div class="vnav"><button id="vPrev" aria-label="Depoimento anterior">←</button><button id="vNext" aria-label="Próximo depoimento">→</button></div>
+        </div>
+        <div class="vstack" id="vstack">
+          <article class="vcard panel corner"><div class="row">
+            <a class="thumb" href="https://www.youtube.com/shorts/EckYKm2XgdI" target="_blank" rel="noopener" aria-label="Assistir depoimento de Gladymar Fuentes no YouTube"><img src="https://i.ytimg.com/vi/EckYKm2XgdI/oar2.jpg" alt="" loading="lazy"><span class="play"><i></i></span></a>
+            <div><h4>Gladymar Fuentes</h4><div class="meta">@dudu_pilot · Mentoria em grupo</div>
+              <blockquote>“Letícia me ajudou a ver que toda a experiência que eu trouxe comigo tinha grande valor.”</blockquote>
+              <div class="ba"><span><b>Antes:</b> piloto comercial na Venezuela, a primeira amazonense a se tornar piloto no país. Chegou ao Brasil com muitas dúvidas: recomeçar, aprender um novo idioma, validar a licença.</span><span><b>Depois da mentoria:</b> validou a licença e hoje também é piloto comercial no Brasil.</span></div>
+              <span class="dim" style="font-size:.76rem">Tradução do espanhol</span></div></div></article>
+          <article class="vcard panel corner"><div class="row">
+            <a class="thumb" href="https://www.youtube.com/shorts/UXH2B_bjq_E" target="_blank" rel="noopener" aria-label="Assistir depoimento de Ueila no YouTube"><img src="https://i.ytimg.com/vi/UXH2B_bjq_E/oar2.jpg" alt="" loading="lazy"><span class="play"><i></i></span></a>
+            <div><h4>Ueila</h4><div class="meta">Manaus · Mentoria em grupo (primeira turma)</div>
+              <blockquote>“Ela tem aviação na palma da mão. Ela sabe como guiar o seu mentorando pra tirar o maior proveito possível de uma vaga, de oportunidades e do crescimento profissional dentro da aviação.”</blockquote>
+              <div class="ba"><span><b>Antes:</b> professora e tradutora.</span><span><b>Depois da mentoria:</b> aprendeu muito e, até hoje, quando tem alguma dúvida, conta com Letícia, que está sempre disposta a ajudar.</span></div></div></div></article>
+          <article class="vcard panel corner"><div class="row">
+            <a class="thumb" href="https://www.youtube.com/shorts/Xu680nkbYEA" target="_blank" rel="noopener" aria-label="Assistir depoimento de Walesca no YouTube"><img src="https://i.ytimg.com/vi/Xu680nkbYEA/oar2.jpg" alt="" loading="lazy"><span class="play"><i></i></span></a>
+            <div><h4>Walesca</h4><div class="meta">Mentoria em grupo</div>
+              <blockquote>“Ela me trouxe direcionamento, conhecimento e, acima de tudo, confiança para acreditar que eu posso conquistar meu espaço na aviação.”</blockquote>
+              <div class="ba"><span><b>Antes:</b> tentava se posicionar e construir uma carreira na aviação brasileira, mas se sentia um pouco perdida.</span><span><b>Depois da mentoria:</b> ganhou direcionamento, conhecimento e confiança. Foi orientada no profissional e no pessoal.</span></div></div></div></article>
+        </div>
+      </div>
+
+      <div class="shots">
+        <figure class="shot panel rv"><div class="im"><img src="https://leticiabrasiloficial.com/assets/depoimento-camille-whatsapp.jpg" alt="Conversa no WhatsApp com Camille: passei na Embraer" loading="lazy"></div><figcaption class="cap"><p>“Passei na Embraer. Passei pro programa de treinamento deles, vão bancar meu mestrado no ITA.”</p><span>Camille · aluna do curso de formação de mecânicos · WhatsApp</span></figcaption></figure>
+        <figure class="shot panel rv"><div class="im"><img src="https://leticiabrasiloficial.com/assets/depoimento-waleska-torres.jpg" alt="Comentário de Waleska Santiago Torres no Instagram" loading="lazy"></div><figcaption class="cap"><p>“É como se você tivesse seu poder de volta.”</p><span>Waleska Santiago Torres · @waleska.torres.169</span></figcaption></figure>
+        <figure class="shot panel rv"><div class="im"><img src="https://leticiabrasiloficial.com/assets/depoimento-dryka-silvas.jpg" alt="Comentário de drykasilvas2 no Instagram" loading="lazy"></div><figcaption class="cap"><p>“O quão foi importante na minha trajetória em não desistir dos meus sonhos.”</p><span>@drykasilvas2 · Instagram</span></figcaption></figure>
+        <figure class="shot panel rv"><div class="im"><img src="https://leticiabrasiloficial.com/assets/depoimento-mensagem-instagram.jpg" alt="Mensagem recebida no Instagram" loading="lazy"></div><figcaption class="cap"><p>“Toda vez que penso em desistir da aviação, vou lá no seu perfil e continuo.”</p><span>Mensagem recebida no Instagram</span></figcaption></figure>
+      </div>
+
+      <div class="wall">
+        <div class="wq panel feature rv"><p>“Se eu tiver que destacar uma única pessoa, seria a Letícia Brasil. Encontrei muitos profissionais com trajetórias admiráveis, mas nenhum deles usou sua experiência para formar um grupo e dizer: quero ajudar vocês a conquistarem seus sonhos, sem cobrar nada em troca. Espero, um dia, estar com minhas ‘asinhas’ no peito, te agradecer pessoalmente e, como você, ajudar outros a conquistarem as suas.”</p><footer><span class="av">M</span><div><b>Mentorada</b><span>Mensagem no WhatsApp</span></div></footer></div>
+        <div class="wq panel rv"><p>“Fui mentorada e posso dizer que o impacto foi grandioso. Tanto na minha vida profissional quanto pessoal! Pode acreditar, até como sorrir você pode direcionar as suas intenções. Ela é cheia de estratégias brilhantes!”</p><p style="margin-top:10px">“Depois de cinco anos tentando entrar para aviação (e quase desistindo), hoje foi a gota de ânimo com esta mentoria. Muito obrigada, Letícia!”</p><footer><span class="av">W</span><div><b>Waleska Santiago Torres</b><span>@waleska.torres.169</span></div></footer></div>
+        <div class="wq panel rv"><div class="bubbles"><span>Comecei o curso de manutenção</span><span>Vc é inspiração</span><span>Desde o congresso da Aviadoras</span><span>Quando crescer quero ser igual a tu</span><span>Quem sabe vc não será minha próxima chef</span></div><p>“Pode divulgar, você foi muito precisa na sua fala, tanto técnica como humana.”</p><footer><span class="av">MB</span><div><b>Manuela Barboza</b><span>MMA Manaus · WhatsApp</span></div></footer></div>
+        <div class="wq panel rv"><p>“Independente da formação, nós sabemos que a aviação não é só sobre as horas de voo ou sobre os cursos. A sua mentoria traz essa clarificação muito grande, acaba alinhando e tranquilizando a gente ao que é necessário e ao que importa. Acolhedora e direcionadora seriam as palavras!”</p><footer><span class="av">B</span><div><b>Bruna</b><span>Mentorada · WhatsApp</span></div></footer></div>
+        <div class="wq panel rv"><p>“Momentos maravilhosos. Muito aprendizado. Irei colocar em prática cada ensinamento porque foram passados com muito profissionalismo e carinho. Sentirei saudades dessas mentorias.”</p><footer><span class="av">Y</span><div><b>Yuujin</b><span>Mentorada</span></div></footer></div>
+        <div class="wq panel rv"><p>“Muito do que você falou simplesmente confirmou o que penso e os exercícios são ótimos para voltar a sonhar. Eu atingi meu sonho maior, que foi voar na VASP, onde meu pai trabalhou de contínuo até supervisor do hangar de ‘Flight controls’.”</p><footer><span class="av">A</span><div><b>Anathereza Canté da Silva</b><span>Mentorada</span></div></footer></div>
+        <div class="wq panel rv"><p>“Confesso que fiquei um pouquinho nervosa. É minha primeira aula no Brasil. Tive a honra de conhecer a Letícia pessoalmente este ano, e poder participar dessa aula hoje me deixou muito feliz e orgulhosa.”</p><footer><span class="av">E</span><div><b>Eduarda</b><span>Piloto AMAB Venezuela</span></div></footer></div>
+        <div class="wq panel rv"><p>“Parabéns pela iniciativa e pela mentoria. Suas palavras foram incríveis, emocionantes e realmente tocantes. Que seu legado continue deixando marcas por onde passar.”</p><footer><span class="av">V</span><div><b>Vanessa Cristina De Souza</b><span>Mentorada</span></div></footer></div>
+        <div class="wq panel feature rv"><p>“A 1 hora de voo e para dentro de nós mesmos.”</p><footer><span class="av">G</span><div><b>Georgia</b><span>Piloto AMAB</span></div></footer></div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:40px">
+        <a class="btn btn-gold" href="#loja">Quero o mesmo resultado <span class="arrow">↗</span></a>
+        <a class="btn btn-line" href="#livros">Começar pelo livro · R$ 49,90</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 LOJA -->
+<section class="section" id="loja">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">09</span><span class="lbl">— Loja</span></div></aside>
+    <div>
+      <div class="head">
+        <span class="kicker">Produtos e preços · compre pelo site</span>
+        <h2 class="h2">Escolha o seu <span class="lg">próximo degrau.</span></h2>
+        <p class="lead">Do livro à Mentoria VIP, cada degrau leva você mais perto do comando. Pagamento à vista no Pix com 5% de desconto ou em até 10x no cartão de crédito (juros da operadora).</p>
+      </div>
+      <div class="store-q">
+        <p>“Você pode continuar sendo passageira da sua própria carreira, ou assumir o comando.”</p>
+        <p>“O seu voo não termina na decolagem. Comigo, você aprende a voar alto e a chegar mais longe do que imaginava.”</p>
+        <p>“Me dê alguém com fome de crescer que eu ensino o caminho.”</p>
+      </div>
+      <div class="climb" id="climb">
+        <article class="step panel"><div class="deg"><span>Degrau</span><b>01 · Livro digital</b></div><h3>Nas Asas de uma Mulher <span class="dim" style="font-size:.85rem">(e-book)</span></h3><dl><dt>Para quem é</dt><dd>Para quem quer começar agora, com o menor investimento.</dd><dt>O que resolve</dt><dd>Mostra, pela minha história real, como uma mulher assume o comando em um ambiente que não foi feito para ela.</dd></dl><div class="pr"><strong>R$ 49,90</strong><small>Pix R$ 47,41 · ou até 10x</small></div><a class="btn btn-line" href="#contato">Quero o livro ↗</a></article>
+        <article class="step panel"><div class="deg"><span>Degrau</span><b>02 · Mentoria</b></div><h3>Mentoria em grupo</h3><dl><dt>Para quem é</dt><dd>Para quem quer desenvolver liderança junto com outras profissionais.</dd><dt>O que resolve</dt><dd>O isolamento de quem decide sozinha. Você ganha repertório, posicionamento e troca de experiências com a turma.</dd></dl><div class="pr"><small>a partir de</small><strong>R$ 799,00</strong><small>Pix R$ 759,05 · ou até 10x</small></div><a class="btn btn-line" href="#contato">Quero a mentoria em grupo ↗</a></article>
+        <article class="step panel"><div class="deg"><span>Degrau</span><b>03 · Mentoria</b></div><h3>Mentoria individual</h3><dl><dt>Para quem é</dt><dd>Para quem tem um desafio específico de carreira ou liderança e quer acompanhamento um a um.</dd><dt>O que resolve</dt><dd>Clareza, posicionamento e tomada de decisão aplicados à sua realidade, e não a um caso genérico.</dd></dl><div class="pr"><small>a partir de</small><strong>R$ 990,00</strong><small>Pix R$ 940,50 · ou até 10x</small></div><a class="btn btn-line" href="#contato">Quero a mentoria individual ↗</a></article>
+        <article class="step panel hot"><span class="badge">Método completo</span><div class="deg"><span>Degrau</span><b>04 · Altitude</b></div><h3>Mentoria ALTITUDE</h3><dl><dt>Para quem é</dt><dd>Para quem quer elevar carreira, liderança e resultados a outro patamar.</dd><dt>O que resolve</dt><dd>Integra gestão estratégica, qualidade, fatores humanos, inteligência emocional e comportamento: o Método Altitude completo.</dd></dl><div class="pr"><small>a partir de</small><strong>R$ 2.990,00</strong><small>Pix R$ 2.840,50 · ou até 10x</small></div><a class="btn btn-gold" href="#contato">Quero a Mentoria ALTITUDE ↗</a></article>
+        <article class="step panel"><div class="deg"><span>Degrau</span><b>05 · VIP</b></div><h3>Mentoria VIP</h3><dl><dt>Para quem é</dt><dd>Para quem quer acompanhamento exclusivo e personalizado, diretamente comigo.</dd><dt>O que resolve</dt><dd>Decisões de alto impacto na carreira ou nos negócios, com atenção total ao seu caso.</dd></dl><div class="pr"><small>a partir de</small><strong>R$ 19.990,00</strong><small>Pix R$ 18.990,50 · ou até 10x</small></div><a class="btn btn-line" href="#contato">Quero a Mentoria VIP ↗</a></article>
+      </div>
+
+      <div class="diag panel corner rv">
+        <div class="gauge" aria-hidden="true"></div>
+        <div><span class="kicker">Diagnóstico · Letícia Aviation Brasil</span><h3 class="h3" style="margin-top:8px">Diagnóstico Rápido de Liderança</h3><p class="muted">10 perguntas, um PDF com o seu diagnóstico e a indicação do seu próximo passo.</p></div>
+        <div class="act"><div><strong>R$ 149,90</strong><div class="dim" style="font-size:.8rem">Pix R$ 142,41 · ou até 10x no cartão</div></div><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-gold" href="https://leticiabrasiloficial.com/diagnostico-rapido-de-lideranca/">Quero o diagnóstico ↗</a><a class="btn btn-line" href="https://leticiabrasiloficial.com/diagnostico-rapido-de-lideranca/">Ver detalhes ↗</a></div></div>
+      </div>
+
+      <div class="lib" id="biblioteca">
+        <div class="head" style="margin-bottom:0">
+          <span class="kicker">Biblioteca · e-books e curso · Método Altitude · entrega automática</span>
+          <h2 class="h2">Comece hoje, <span class="lg">no seu ritmo.</span></h2>
+          <p class="lead">E-books por R$ 39,90 e cursos em PDF por R$ 297, para estudar sozinha e aplicar na próxima reunião. Materiais 100% em PDF: assim que o pagamento é confirmado, você recebe o arquivo automaticamente no seu e-mail e no seu WhatsApp.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Filtrar biblioteca">
+          <button role="tab" aria-selected="true" data-f="all">Todos</button>
+          <button role="tab" aria-selected="false" data-f="ma">E-books Método Altitude</button>
+          <button role="tab" aria-selected="false" data-f="lb">E-books LB Ecosystem</button>
+          <button role="tab" aria-selected="false" data-f="course">Cursos em PDF</button>
+        </div>
+        <div class="lib-grid" id="libGrid"></div>
+        <div class="lib-foot">
+          <span>Próximo passo: <a class="in" href="https://leticiabrasiloficial.com/diagnostico-rapido-de-lideranca/">Diagnóstico de Liderança</a> ou <a class="in" href="#loja">mentoria</a>.</span>
+          <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-line" href="https://leticiabrasiloficial.com/biblioteca/">Ver todos os e-books e cursos ↗</a><a class="btn btn-ghost" href="https://leticiabrasiloficial.com/lb-ecosystem/">Produtos LB Ecosystem ↗</a><a class="btn btn-ghost" href="https://leticiabrasiloficial.com/biblioteca/">Checklist Decidir Sem Medo grátis</a></span>
+        </div>
+      </div>
+
+      <div class="extras">
+        <article class="extra panel rv"><span class="kicker">Também na loja · consultoria por hora</span><h3>Consultoria</h3><p><b class="gold" style="font-weight:500">Para quem é:</b> empresas e líderes com um desafio pontual de gestão, liderança, qualidade ou negócios.</p><p>Sessões estratégicas e objetivas para destravar uma decisão. Você contrata só as horas de que precisa.</p><div class="pr"><small>a partir de</small>R$ 200,00/hora<small>Pix R$ 190,00/hora · ou até 10x no cartão</small></div><a class="btn btn-line" href="#contato">Quero a consultoria ↗</a></article>
+        <article class="extra panel rv"><span class="kicker">LB Ecosystem · assinatura mensal</span><h3>Assinatura LB Ecosystem</h3><p><b class="gold" style="font-weight:500">Para quem é:</b> mulheres que querem desenvolvimento contínuo, todo mês, dentro da LB Ecosystem.</p><p>Acesso aos conteúdos exclusivos no canal da LB Ecosystem no WhatsApp enquanto a assinatura estiver ativa.</p><div class="pr"><small>cobrança recorrente</small>R$ 39,90/mês<small>Pix mensal ou semestral com 5% de desconto · Cartão: cobrança mensal pelo C6 Pay</small></div><a class="btn btn-line" href="#contato">Quero assinar ↗</a></article>
+        <article class="extra panel rpg rv"><span class="kicker" style="color:var(--sage)">Voo da Letícia · RPG grátis</span><h3>Voo da Letícia RPG</h3><p>Deixe nome, e-mail e WhatsApp para liberar o jogo. Você no comando em 10 capítulos: suas escolhas revelam onde a liderança trava, e no resultado final o jogo mostra o produto feito para resolver exatamente esse problema.</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:auto"><a class="btn btn-gold" href="https://leticiabrasiloficial.com/jogo-rpg/">Jogar o RPG agora ↗</a><a class="btn btn-line" href="https://muse.ai/s/jogo-de-voo-bxz74xpxehaxwjb/n90w-prQaERwKOw9yv4dhrppEX9xEHESARYwN7nPEtA" target="_blank" rel="noopener">Mini jogo de voo ↗</a></div></article>
+      </div>
+      <div class="paybox">
+        <div class="panel"><b>Pix à vista · 5% de desconto</b><span>Chave Pix (celular): (62) 99213-9448 · direto na conta C6 Bank</span></div>
+        <div class="panel"><b>Cartão de crédito</b><span>Em até 10x, com juros da operadora · pagamento seguro C6 Pay</span></div>
+      </div>
+      <div class="closer panel corner rv">
+        <div><span class="kicker">Antes de fechar</span><h3 style="margin-top:10px">A diferença entre quem executa e quem comanda <span class="lg">é uma decisão.</span></h3><p class="muted" style="margin-top:10px">Você já sabe onde está travando. Escolha o degrau que cabe no seu momento e comece hoje.</p></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-gold" href="#livros">Quero o livro por R$ 49,90 ↗</a><a class="btn btn-line" href="#loja">Quero conhecer as mentorias ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 MARCAS -->
+<section class="section" id="ecossistema">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">10</span><span class="lbl">— Marcas</span></div></aside>
+    <div>
+      <div class="head">
+        <span class="kicker">Duas marcas, uma visão</span>
+        <h2 class="h2">Letícia Aviation Brasil <span class="lg">x LB Ecosystem.</span></h2>
+        <p class="lead">Uma é a minha marca pessoal. A outra é o ecossistema que criei para mulheres. Entenda o que cada uma oferece.</p>
+      </div>
+      <div class="brands">
+        <article class="brand-card panel corner rv">
+          <span class="kicker">Marca pessoal</span><h3>Letícia Aviation Brasil</h3>
+          <p class="muted">Onde eu atendo você e a sua empresa diretamente: mentorias, palestras e consultorias com o método da aviação. É também por onde compartilho a rotina de quem lidera a ANX Aviation Service.</p>
+          <ul><li><b>Mentorias</b>Em grupo, individual, ALTITUDE e VIP</li><li><b>Palestras</b>Palestras e treinamentos para empresas</li><li><b>Consultoria</b>Gestão, liderança e qualidade</li></ul>
+          <div class="acts"><a class="btn btn-gold" href="#loja">Ver mentorias ↗</a><a class="btn btn-line" href="https://www.instagram.com/leticiaviationbrasil/" target="_blank" rel="noopener">@leticiaviationbrasil ↗</a></div>
+        </article>
+        <article class="brand-card panel eco rv">
+          <span class="kicker" style="color:#c98a95">Ecossistema para mulheres</span><h3>LB Ecosystem</h3>
+          <p class="muted">O ecossistema de desenvolvimento integral para a mulher que decide ir além, onde carreira, emoção e negócios se conectam. O crescimento de uma líder não acontece em áreas isoladas.</p>
+          <ul><li><em>01</em><b>LB Network</b>Conexões estratégicas, networking e parcerias</li><li><em>02</em><b>LB Academy</b>Cursos, treinamentos e competências</li><li><em>03</em><b>LB Leadership</b>Liderança humanizada e alta performance</li><li><em>04</em><b>LB Human</b>Autoconhecimento e inteligência emocional</li><li><em>05</em><b>LB Business</b>Empreendedorismo, estratégia e gestão</li><li><em>06</em><b>LB Mentoring</b>Mentorias e direcionamento estratégico</li><li><em>07</em><b>LB Events</b>Eventos, palestras e encontros</li></ul>
+          <div class="acts"><a class="btn btn-gold" href="#loja">Assinar a LB Ecosystem ↗</a><a class="btn btn-line" href="https://www.instagram.com/lbecosystem/" target="_blank" rel="noopener">@lbecosystem ↗</a></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 PALESTRAS -->
+<section class="section" id="palestras">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">11</span><span class="lbl">— Palestras</span></div></aside>
+    <div class="talks">
+      <div>
+        <div class="head" style="margin-bottom:24px">
+          <span class="kicker">Palestras e treinamentos para empresas</span>
+          <h2 class="h2">Leve o método da aviação <span class="lg">para a sua equipe.</span></h2>
+          <p class="lead">Palestras e treinamentos construídos a partir de experiências reais de liderança, gestão e qualidade em um setor de alta responsabilidade. Para empresas, instituições e eventos que querem equipes que decidem melhor e erram menos.</p>
+        </div>
+        <ul class="talk-list">
+          <li>Segurança e sustentabilidade: dois lados da mesma turbina que move a aviação</li>
+          <li>Mudando a rota: o impacto das mulheres no futuro da aviação</li>
+          <li>Fator humano na manutenção</li>
+          <li class="agro">Qualificação profissional para a aviação agrícola</li>
+          <li>Liderança humanizada e tomada de decisão em ambientes de pressão</li>
+        </ul>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:28px"><a class="btn btn-gold" href="#contato">Solicitar proposta ↗</a><a class="btn btn-line" href="#contato">Consultoria para empresas ↗</a></div>
+      </div>
+      <div class="talk-media rv">
+        <img src="https://leticiabrasiloficial.com/assets/palestra-safety-day-fln.jpg" alt="Letícia Brasil palestrando" loading="lazy">
+        <p class="cap">Já palestrei no 1º Congresso de Manutenção Aeronáutica, no Safety Day FLN, na AeroWeek 2025, na PUC Goiás e na Escola Voemais Aeronáutica.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 BLOG -->
+<section class="section" id="blog">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">12</span><span class="lbl">— Do blog</span></div></aside>
+    <div>
+      <div class="head">
+        <span class="kicker">Do blog · conteúdo gratuito</span>
+        <h2 class="h2">Do blog: <span class="lg">liderança na prática.</span></h2>
+        <p class="lead">Artigos curtos e diretos sobre decisão, posicionamento e liderança. Cada um termina com o próximo passo: o livro ou a mentoria certa para você.</p>
+      </div>
+      <div class="blog">
+        <a class="post panel rv" href="https://leticiabrasiloficial.com/lideranca/tomada-de-decisao-sob-pressao/"><span class="kicker">Decisão</span><h3>Tomada de decisão sob pressão: como decidir com clareza quando tudo pesa</h3><span class="nx">Próximo passo: Mentoria individual ↗</span></a>
+        <a class="post panel rv" href="https://leticiabrasiloficial.com/lideranca/voz-ativa-e-posicionamento/"><span class="kicker">Posicionamento</span><h3>Voz ativa e posicionamento profissional: como ser ouvida e respeitada no trabalho</h3><span class="nx">Próximo passo: Mentoria em grupo ↗</span></a>
+        <a class="post panel rv" href="https://leticiabrasiloficial.com/lideranca/lideranca-feminina/"><span class="kicker">Liderança feminina</span><h3>Liderança feminina em setores dominados por homens: como conquistar respeito e espaço</h3><span class="nx">Próximo passo: o livro por R$ 49,90 ↗</span></a>
+        <a class="post panel rv" href="https://leticiabrasiloficial.com/lideranca/licoes-da-aviacao-para-a-gestao/"><span class="kicker">Aviação &amp; gestão</span><h3>Margem zero para erro: o que a aviação ensina sobre gestão, excelência e cultura</h3><span class="nx">Próximo passo: Mentoria ALTITUDE ↗</span></a>
+      </div>
+      <div class="podcast panel rv">
+        <a class="pimg" href="https://www.youtube.com/watch?v=elG_a_qXZU0" target="_blank" rel="noopener" aria-label="Assistir ao episódio de estreia no YouTube"><img src="https://i.ytimg.com/vi/elG_a_qXZU0/hqdefault.jpg" alt="" loading="lazy"><span class="play"><i></i></span></a>
+        <div><span class="kicker">Podcast Letícia Brasil · episódio de estreia</span><h3 style="margin-top:8px">Respirar, decidir e liderar.</h3><p class="muted">Uma conversa com Priscila Santos.</p></div>
+        <div class="links"><a class="tlink" href="https://www.youtube.com/watch?v=elG_a_qXZU0" target="_blank" rel="noopener">Assistir no YouTube ↗</a><a class="tlink" href="https://www.youtube.com/shorts/YjX79-hXUbw" target="_blank" rel="noopener">Vídeo: A liderança na aviação ↗</a><a class="tlink" href="https://www.youtube.com/shorts/Lz-eA3D0j5Q" target="_blank" rel="noopener">Vídeo: O líder que escuta a equipe ↗</a></div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:24px"><a class="btn btn-line" href="https://leticiabrasiloficial.com/blog/">Ir para o blog ↗</a><a class="btn btn-ghost" href="https://leticiabrasiloficial.com/lideranca/">Guia completo de liderança ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 FAQ -->
+<section class="section" id="duvidas">
+  <div class="wrap frame">
+    <aside class="rail"><div class="inner"><span class="num">13</span><span class="lbl">— Dúvidas</span></div></aside>
+    <div class="faq">
+      <div class="head">
+        <span class="kicker">Perguntas frequentes</span>
+        <h2 class="h2">Antes de decidir, <span class="lg">tire suas dúvidas.</span></h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><a class="btn btn-gold" href="#loja">Escolher meu degrau ↗</a><a class="btn btn-line" href="#contato">Falar com a Letícia ↗</a></div>
+      </div>
+      <div>
+        <details><summary>Para quem é cada produto?</summary><p>E-book: para quem quer começar agora, com o menor investimento. Mentoria em grupo: para quem quer desenvolver liderança com troca entre participantes. Mentoria individual: para um desafio específico, um a um. Mentoria ALTITUDE: para quem quer o Método Altitude completo. Mentoria VIP: acompanhamento exclusivo e personalizado comigo. Consultoria: para empresas e líderes com um desafio pontual, por hora. Assinatura LB Ecosystem: para quem quer conteúdo exclusivo todo mês.</p></details>
+        <details><summary>Por qual produto eu começo?</summary><p>Se você quer entender o caminho antes de investir mais, comece pelo livro. Se já sabe que precisa de acompanhamento, escolha a mentoria em grupo ou a individual. Se quer o método completo, vá direto para a ALTITUDE. Na dúvida, fale comigo pelo formulário de contato.</p></details>
+        <details><summary>Como acesso o que comprei?</summary><p>Você faz o pedido aqui no site e paga no Pix ou no cartão. Os e-books do Método Altitude e o Lab Auditoria de Liderança chegam em PDF, automaticamente, no e-mail e no WhatsApp informados no pedido, assim que o pagamento é confirmado. Nos demais produtos, depois que o pagamento é confirmado, entro em contato pelo WhatsApp e pelo e-mail informados. Envio o e-book, agendamos a mentoria ou a consultoria, ou libero o seu acesso ao canal exclusivo da assinatura no WhatsApp.</p></details>
+        <details><summary>Quais são as formas de pagamento?</summary><p>Pix à vista com 5% de desconto, direto na conta C6 Bank, ou cartão de crédito em até 10x (juros da operadora) no ambiente seguro do C6 Pay. O código Pix é gerado na hora, já com o desconto.</p></details>
+        <details><summary>Como funciona a assinatura mensal da LB Ecosystem?</summary><p>A cobrança é recorrente, todo mês. No cartão, a mensalidade é cobrada pelo C6 Pay. No Pix, você paga a mensalidade todo mês com o código que recebe. Enquanto a assinatura estiver ativa, você tem acesso aos conteúdos exclusivos no canal exclusivo da LB Ecosystem no WhatsApp.</p></details>
+        <details><summary>Por que os valores das mentorias são “a partir de”?</summary><p>O valor indicado é a entrada do programa. Formatos personalizados, como mais sessões ou atendimento para equipes, são alinhados diretamente comigo.</p></details>
+        <details><summary>Vocês atendem empresas?</summary><p>Sim. Faço palestras, treinamentos e consultorias para empresas, instituições e eventos. Use o botão “Solicitar proposta” e conte o que você precisa.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROXIMO PASSO (liquid) -->
+<section class="final" id="proximo-passo">
+  <canvas class="liquid" data-liquid></canvas>
+  <div class="shade"></div>
+  <div class="wrap content">
+    <span class="kicker" style="color:var(--gold-2)">O próximo passo</span>
+    <h2>O próximo passo não é esperar mais um ano. <span class="lg">É decidir hoje.</span></h2>
+    <span class="q">“A próxima decolagem pode ser a sua. A pergunta é: você vai estar no comando, ou assistindo da janela?”</span>
+    <div class="final-actions"><a class="btn btn-gold" href="#livros">Quero o livro por R$ 49,90 <span class="arrow">↗</span></a><a class="btn btn-line" href="#loja" style="background:rgba(9,9,9,.6)">Quero conhecer as mentorias <span class="arrow">↗</span></a></div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="section" id="contato">
+  <div class="wrap contact">
+    <div class="contact-info panel corner rv">
+      <span class="kicker">Contato</span>
+      <h2 class="h2">Ainda com dúvida? <span class="lg">Fale comigo.</span></h2>
+      <p class="muted">Para mentorias, palestras, treinamentos, consultoria para empresas e parcerias, deixe seus dados. Eu retorno pelo WhatsApp.</p>
+      <div class="ch">
+        <a href="mailto:contato@leticiabrasiloficial.com"><span>contato@leticiabrasiloficial.com</span><span class="gold">↗</span></a>
+        <a href="https://www.instagram.com/leticiaviationbrasil/" target="_blank" rel="noopener"><span>Instagram</span><span class="gold">↗</span></a>
+        <a href="https://www.linkedin.com/in/leticia-raquel-brasil-xavier-7115ba116/" target="_blank" rel="noopener"><span>LinkedIn</span><span class="gold">↗</span></a>
+      </div>
+    </div>
+    <form class="form panel rv" onsubmit="event.preventDefault();this.querySelector('button').textContent='Mensagem pronta para envio';">
+      <label class="hp" aria-hidden="true">Não preencha este campo:<input tabindex="-1" autocomplete="off" name="website"></label>
+      <label>Nome<input name="nome" required autocomplete="name"></label>
+      <label>WhatsApp<input name="whatsapp" required inputmode="tel" autocomplete="tel"></label>
+      <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+      <label>Instagram<input name="instagram" placeholder="@"></label>
+      <label class="full">Interesse
+        <select name="interesse"><option>Mentoria em grupo</option><option>Mentoria individual</option><option>Mentoria ALTITUDE</option><option>Mentoria VIP</option><option>Palestra ou treinamento</option><option>Consultoria para empresas</option><option>Parcerias</option></select>
+      </label>
+      <button class="btn btn-gold" type="submit">Enviar mensagem ↗</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div><a href="#inicio" class="logo" style="margin-bottom:22px"><span class="logo-box lg">LB</span><span class="logo-txt">LETÍCIA<span>BRASIL</span></span></a><div class="big">Aprender a <span class="lg">comandar.</span></div><p class="muted" style="margin-top:14px">Decidir sem medo. Ter voz ativa.</p></div>
+      <nav class="foot-links" aria-label="Rodapé">
+        <a href="https://leticiabrasiloficial.com/sobre/">Sobre ↗</a><a href="https://leticiabrasiloficial.com/mentorias/">Mentorias ↗</a><a href="https://leticiabrasiloficial.com/palestras/">Palestras ↗</a><a href="https://leticiabrasiloficial.com/lideranca/">Guia de liderança ↗</a><a href="https://leticiabrasiloficial.com/blog/">Leia o blog ↗</a><a href="https://leticiabrasiloficial.com/biblioteca/">Biblioteca ↗</a><a href="https://leticiabrasiloficial.com/area-de-membros/">Área de membros ↗</a><a href="#inicio">Voltar ao topo ↑</a>
+      </nav>
+    </div>
+    <div class="foot-bot"><span>© 2026 LETÍCIA BRASIL. TODOS OS DIREITOS RESERVADOS.</span><span>EXPERIÊNCIA · ESTRATÉGIA · FUTURO</span><span>PR-LBI · LETÍCIA BRASIL</span></div>
+  </div>
+</footer>
+
+<div class="sound">
+  <button id="sndBtn" aria-pressed="false" aria-label="Ativar som do motor do Ipanema">Motor: desligado</button>
+  <button id="flyBtn" aria-pressed="true" aria-label="Pausar ou retomar o voo">Pausar</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+document.body.classList.remove('no-js');if(location.search.includes('print'))document.documentElement.classList.add('print');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches||location.search.includes('print');
+
+/* library */
+const P=[
+ ['ma','E-book · Posicionamento','Voz Ativa','Para quem decide muito e ainda não é ouvida na mesma medida.','Como se posicionar, discordar do superior e ser ouvida sem perder autoridade, com frases prontas e roteiros.','https://leticiabrasiloficial.com/ebooks/voz-ativa/'],
+ ['ma','E-book · Decisão','Decida Sem Medo','Para quem trava na hora de decidir.','Como decidir sob pressão usando os protocolos da aviação.','https://leticiabrasiloficial.com/ebooks/decida-sem-medo/'],
+ ['ma','E-book · Posicionamento','Esse Espaço Também É Meu','Para quem lidera em ambientes majoritariamente masculinos.','Como entrar, ficar e comandar em ambientes majoritariamente masculinos sem se diminuir.','https://leticiabrasiloficial.com/ebooks/esse-espaco-tambem-e-meu/'],
+ ['ma','E-book · Gestão','Delegar Sem Perder o Controle','Para líderes que centralizam tudo e viraram o gargalo da equipe.','Passo a passo para delegar e acompanhar sem virar refém da equipe, com modelos e checklist.'],
+ ['ma','E-book · Comunicação','Feedback Difícil em 3 Minutos','Para quem vem adiando aquela conversa que precisa acontecer.','Como dar feedback duro sem quebrar a relação: fato, impacto, pedido e respeito, em roteiros prontos.'],
+ ['ma','E-book · Fatores humanos','O Erro Não É o Problema','Para gestoras que querem uma equipe que reporta o erro em vez de escondê-lo.','Fatores humanos aplicados à gestão: como lidar com o erro sem esconder e sem culpar.'],
+ ['ma','E-book · Precificação','Cobrar Pelo Que Você Vale','Para profissionais e empresárias que cobram menos do que entregam.','Como precificar e se posicionar sem perder autoridade, sustentar o preço e dizer não ao desconto.'],
+ ['ma','E-book · Letícia Aviation Brasil','A Solidão de Quem Comanda','Mulheres que lideram uma equipe grande, ou várias, e sentem esse peso todos os dias.','Liderar grandes equipes sem se isolar e sem carregar tudo sozinha.'],
+ ['ma','E-book · Letícia Aviation Brasil','Executar Sem Travar','Mulheres com planos bons que não saem do papel, na empresa, na equipe ou na carreira.','Por que planos falham na execução e como tirar a decisão do papel.'],
+ ['ma','E-book · Letícia Aviation Brasil','Margem Zero','Mulheres que lideram pessoas, processos ou resultados e decidem sobre coisas que afetam gente de verdade.','O rigor da aviação aplicado a decisões, processos e segurança no trabalho.'],
+ ['lb','E-book · LB Ecosystem','Não Me Anulo Para Liderar','Mulheres que lideram no trabalho, em casa e na vida e se colocam sempre por último.','Culpa, sobrecarga e limites: como parar de se abandonar para dar conta de tudo.'],
+ ['lb','E-book · LB Ecosystem','Calma Sob Pressão','Mulheres que lideram equipes, empresas, projetos ou a própria casa e sentem a pressão como rotina.','Inteligência emocional para não explodir nem travar quando tudo aperta.'],
+ ['lb','E-book · LB Ecosystem','Eu Mereço Ocupar Esse Lugar','Mulheres que lideram e convivem com a sensação de ser uma fraude prestes a ser descoberta.','Segurança, autoestima e a sensação de não pertencer ao lugar que você já ocupa.'],
+ ['lb','E-book · LB Ecosystem','Cansada, Não Fraca','Mulheres que aprenderam a aguentar tudo em silêncio.','Cansaço de quem carrega tudo, recuperação, rotina e limites.'],
+ ['course','Lab · Curso em PDF','Lab Auditoria de Liderança','Para quem já lidera e sente que algo está escapando entre os dedos.','Auditar falhas antes da crise, da aviação aos negócios: checklist, indicadores e plano de correção.'],
+ ['course','Curso em PDF','Altitude Essencial','Para quem quer começar pelo método.','Fundamentos do Método Altitude.','https://leticiabrasiloficial.com/cursos/altitude-essencial/'],
+ ['course','Curso em PDF','Decisão Sob Pressão','Quem ocupa cargo de liderança, gestão ou coordenação e decide todos os dias.','Método completo para decidir rápido e com segurança.'],
+ ['course','Curso em PDF','Comandar em Território Masculino','Mulheres em ambientes majoritariamente masculinos.','Posicionamento, voz, alianças, limites e autoridade em ambientes majoritariamente masculinos.','https://leticiabrasiloficial.com/cursos/comandar-em-territorio-masculino/'],
+ ['course','Curso em PDF','Liderança Humanizada e Alta Performance','Líderes, gestoras e gestores que têm equipe, meta e pressão no dia a dia.','Como comandar pessoas sem perder o humano.'],
+ ['course','Curso em PDF','Gestão e Processos Para Líderes','Gestoras, coordenadoras, supervisoras, empresárias e líderes em formação.','Processos, qualidade e melhoria contínua.'],
+ ['course','Curso em PDF','Fatores Humanos e Segurança Operacional','Mecânicos, inspetores, técnicos e supervisores da manutenção aeronáutica.','Para profissionais e empresas da aviação.'],
+ ['course','Curso em PDF · LB Ecosystem','Inteligência Emocional Para Mulheres Que Lideram','Mulheres que lideram e querem responder em vez de reagir.','Comandar a si mesma antes de comandar os outros.'],
+ ['course','Curso em PDF · LB Ecosystem','Relações Que Sustentam','Mulheres que comandam no trabalho e em casa e sentem a solidão de quem está no comando.','Vínculos, limites e apoio para quem comanda.'],
+ ['course','Curso em PDF · LB Ecosystem','Do Esgotamento à Clareza','Mulheres que lideram e não podem se recolher por meses para se recuperar.','Reconstruir-se sem parar de liderar.']
+];
+const grid=document.getElementById('libGrid');
+grid.innerHTML=P.map(p=>{
+  const c=p[0]==='course',lb=p[0]==='lb'||p[1].includes('LB Eco');
+  const brand=lb?'LB ECOSYSTEM':'MÉTODO ALTITUDE';
+  return `<article class="prod panel" data-c="${p[0]}">
+    <div class="pcover ${c?'course':(lb?'lb':'ma')}"><span class="brand">${brand}</span><h4>${p[2]}</h4><span class="auth">LETÍCIA BRASIL</span></div>
+    <div class="pbody"><span class="cat">${p[1]}</span><h5>${p[2]}</h5><p class="who">${p[3]}</p><p>${p[4]}</p>
+    <div class="pfoot"><div><strong>${c?'R$ 297,00':'R$ 39,90'}</strong><small>${c?'Pix R$ 282,15':'Pix R$ 37,91'} · até 10x</small></div><a href="${p[5]||'#contato'}">${c?'Quero o curso':'Quero o e-book'} ↗</a></div></div></article>`;
+}).join('');
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  grid.querySelectorAll('.prod').forEach(el=>{el.style.display=(b.dataset.f==='all'||el.dataset.c===b.dataset.f)?'':'none'});
+  if(window.ScrollTrigger)ScrollTrigger.refresh();
+}));
+
+/* menu */
+const mb=document.querySelector('.menu-btn'),mm=document.getElementById('mmenu');
+mb.addEventListener('click',()=>{const o=mm.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mm.classList.remove('open');mb.setAttribute('aria-expanded',false)}));
+
+/* testimonial stack */
+const cards=[...document.querySelectorAll('.vcard')];let vi=0;
+function layoutV(){cards.forEach((c,i)=>{const d=(i-vi+cards.length)%cards.length,pos=d===0?0:(d===1?1:-1);
+  c.classList.toggle('active',d===0);
+  c.style.transform=`translateY(calc(-50% + ${pos*175}px)) scale(${d===0?1:.92})`;
+  c.style.opacity=d===0?1:.3;c.style.filter=d===0?'none':'blur(1.5px)';c.style.zIndex=d===0?3:1;});}
+cards.forEach((c,i)=>c.addEventListener('click',e=>{if(!c.classList.contains('active')){e.preventDefault();vi=i;layoutV();}}));
+document.getElementById('vNext').onclick=()=>{vi=(vi+1)%cards.length;layoutV()};
+document.getElementById('vPrev').onclick=()=>{vi=(vi-1+cards.length)%cards.length;layoutV()};
+layoutV();
+
+/* spray particles (driven by the 3D plane) */
+const cv=document.getElementById('spray'),ctx=cv.getContext('2d');
+let W,H,parts=[],flying=!reduce;
+function rs(){const r=cv.getBoundingClientRect();W=cv.width=r.width;H=cv.height=r.height}
+rs();addEventListener('resize',rs);
+window.LBflying=()=>flying;
+function loop(){
+  if(flying&&window.P3&&P3.ready){const pts=P3.spray();if(pts)for(const q of pts){if(Math.random()<.5)parts.push({x:q.x+(Math.random()-.5)*3,y:q.y,vx:q.vx*(.5+Math.random()*.6),vy:.5+Math.random()*1.1,a:.5,r:.8+Math.random()*1.5});}}
+  ctx.clearRect(0,0,W,H);
+  parts=parts.filter(p=>p.a>0.02);
+  for(const p of parts){p.x+=p.vx;p.y+=p.vy;p.a*=.965;ctx.fillStyle=`rgba(232,226,196,${p.a})`;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fill();}
+  requestAnimationFrame(loop);
+}
+if(!reduce)requestAnimationFrame(loop);
+const flyBtn=document.getElementById('flyBtn');
+flyBtn.onclick=()=>{flying=!flying;flyBtn.setAttribute('aria-pressed',flying);flyBtn.textContent=flying?'Pausar':'Retomar'};
+
+/* engine sound */
+let ac,eng;const snd=document.getElementById('sndBtn');
+snd.onclick=()=>{
+  if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();
+    const o=ac.createOscillator(),o2=ac.createOscillator(),g=ac.createGain(),f=ac.createBiquadFilter(),lfo=ac.createOscillator(),lg=ac.createGain();
+    o.type='sawtooth';o.frequency.value=58;o2.type='square';o2.frequency.value=116;f.type='lowpass';f.frequency.value=420;
+    lfo.frequency.value=9;lg.gain.value=.025;lfo.connect(lg);lg.connect(g.gain);
+    g.gain.value=0;o.connect(f);o2.connect(f);f.connect(g);g.connect(ac.destination);o.start();o2.start();lfo.start();eng=g;}
+  const on=snd.getAttribute('aria-pressed')!=='true';
+  snd.setAttribute('aria-pressed',on);snd.textContent=on?'Motor: ligado':'Motor: desligado';
+  if(ac.state==='suspended')ac.resume();
+  eng.gain.setTargetAtTime(on?.05:0,ac.currentTime,.3);
+};
+
+/* liquid gold shader (WebGL) */
+(function(){
+  const FS=`precision highp float;uniform vec2 r;uniform float t;
+  float S(vec2 p){float u=p.x,v=p.y;
+    float w1=sin(u*.8+sin(v*1.9+u*.5+t*.25)*1.8);
+    float w2=cos(v*1.4-u*.6+sin(u*1.3-t*.18)*1.4);
+    float s=sin(v*3.+u*.9+w1*2.+w2*1.2+t*.35);
+    s+=sin(v*5.5-u*.7+w1*2.6+w2*1.6-t*.28)/1.9;
+    s+=sin(v*8.5+u*.5+w1*1.4+w2*2.+t*.4)/2.8;return s;}
+  vec3 ramp(float x){
+    vec3 c0=vec3(.188,.102,.016),c1=vec3(.47,.29,.047),c2=vec3(.72,.517,.141),c3=vec3(.84,.659,.251),c4=vec3(.925,.776,.408),c5=vec3(.988,.91,.667);
+    x=clamp(x,0.,1.)*5.;
+    if(x<1.)return mix(c0,c1,x);if(x<2.)return mix(c1,c2,x-1.);if(x<3.)return mix(c2,c3,x-2.);if(x<4.)return mix(c3,c4,x-3.);return mix(c4,c5,x-4.);}
+  void main(){vec2 uv=gl_FragCoord.xy/r;vec2 p=vec2(uv.x*3.5*r.x/r.y,(1.-uv.y)*3.5);
+    float e=.004,s=S(p);float gx=(S(p+vec2(e,0.))-s)/e*e,gy=(S(p+vec2(0.,e))-s)/e*e;
+    float n=clamp(.5+(-gx*1.+gy*2.4)*18.,0.,1.);n=n*.8+.2*(.5+.5*sin(s*2.));
+    float spec=pow(clamp((n-.8)/.2,0.,1.),1.6);float dk=pow(clamp((.28-n)/.28,0.,1.),.9);
+    vec3 col=ramp(n)+spec*vec3(.12,.1,.05);col*=1.-.5*dk;gl_FragColor=vec4(col,1.);}`;
+  const VS='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
+  document.querySelectorAll('[data-liquid]').forEach(cv=>{
+    const gl=cv.getContext('webgl',{antialias:false});
+    if(!gl){cv.style.background='url(assets/ouro-liquido.jpg) center/cover';return;}
+    const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o};
+    const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);gl.useProgram(pr);
+    const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+    const loc=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+    const ur=gl.getUniformLocation(pr,'r'),ut=gl.getUniformLocation(pr,'t');
+    let vis=true;new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(cv);
+    const scale=.5;
+    function size(){cv.width=Math.max(2,cv.clientWidth*scale);cv.height=Math.max(2,cv.clientHeight*scale);gl.viewport(0,0,cv.width,cv.height)}
+    size();addEventListener('resize',size);
+    const t0=performance.now();
+    function draw(now){requestAnimationFrame(draw);if(!vis)return;if(cv.width!==Math.floor(cv.clientWidth*scale))size();
+      gl.uniform2f(ur,cv.width,cv.height);gl.uniform1f(ut,reduce?3:(now-t0)/1000);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);}
+    requestAnimationFrame(draw);
+  });
+})();
+
+/* GSAP */
+if(window.gsap&&!reduce){
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.from('.hero-copy > *',{y:36,opacity:0,duration:1,stagger:.1,ease:'power3.out'});
+  gsap.from('.hero-photo img',{opacity:0,scale:1.05,duration:1.6,ease:'power2.out'});
+  gsap.from('.hero-card',{x:-30,opacity:0,duration:1.2,delay:.6,ease:'power3.out'});
+  gsap.to('.hero-photo img',{yPercent:7,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.utils.toArray('.rv').forEach(el=>gsap.to(el,{y:0,opacity:1,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+  gsap.utils.toArray('.b-card, .stage .ph img').forEach(el=>gsap.fromTo(el,{scale:.92},{scale:1,ease:'none',scrollTrigger:{trigger:el,start:'top bottom',end:'top 55%',scrub:true}}));
+  const rt=document.getElementById('revealText');
+  rt.innerHTML=rt.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
+  gsap.to('#revealText .w',{opacity:1,stagger:.1,ease:'none',scrollTrigger:{trigger:'#manifesto',start:'top 70%',end:'center 45%',scrub:true}});
+  gsap.utils.toArray('.cost-card .bar').forEach(b=>gsap.to(b,{width:'100%',duration:1.4,ease:'power2.out',scrollTrigger:{trigger:b,start:'top 85%'}}));
+  window.addEventListener('load',()=>ScrollTrigger.refresh());
+  const mmq=gsap.matchMedia();
+  mmq.add('(min-width: 901px)',()=>{
+    const hs=document.getElementById('hScroll');
+    gsap.to(hs,{x:()=>-(hs.scrollWidth-innerWidth+32),ease:'none',scrollTrigger:{trigger:'.traj',start:'top 74px',end:()=>'+='+(hs.scrollWidth-innerWidth+200),pin:true,scrub:1,invalidateOnRefresh:true,refreshPriority:1}});
+    ScrollTrigger.create({trigger:'.method',start:'top 110px',end:()=>'bottom '+(document.getElementById('methodLeft').offsetHeight+110)+'px',pin:'#methodLeft',pinSpacing:false,invalidateOnRefresh:true});
+  });
+  mmq.add('(max-width: 900px)',()=>{document.getElementById('hScroll').style.cssText+='overflow-x:auto;width:100%;scroll-snap-type:x mandatory;padding-bottom:12px'});
+  const letters=[...document.querySelectorAll('#altLetters span')];
+  document.querySelectorAll('.m-card').forEach((c,i)=>{
+    gsap.from(c,{opacity:.25,x:40,duration:.8,scrollTrigger:{trigger:c,start:'top 80%',toggleActions:'play none none reverse'}});
+    ScrollTrigger.create({trigger:c,start:'top 60%',onEnter:()=>letters.forEach((l,j)=>l.classList.toggle('on',j<=i)),onLeaveBack:()=>letters.forEach((l,j)=>l.classList.toggle('on',j<i))});
+  });
+  gsap.from('.step',{y:70,opacity:0,stagger:.1,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'#climb',start:'top 80%'}});
+  gsap.utils.toArray('.qcard').forEach(q=>gsap.from(q,{y:50,opacity:0,duration:1,scrollTrigger:{trigger:q,start:'top 90%'}}));
+} else {
+  document.querySelectorAll('.rv').forEach(e=>{e.style.opacity=1;e.style.transform='none'});
+  document.getElementById('hScroll').style.cssText+='overflow-x:auto;width:100%';
+  document.querySelectorAll('#altLetters span').forEach(s=>s.classList.add('on'));
+}
+</script>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches||location.search.includes('print');
+const cv=document.getElementById('plane3d'),hero=document.querySelector('.hero');
+let renderer;
+try{renderer=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});}catch(e){console.warn('sem WebGL',e);}
+if(renderer){
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
+const scene=new THREE.Scene();
+scene.environment=new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(),.04).texture;
+const cam=new THREE.PerspectiveCamera(28,1,.1,200);
+cam.position.set(0,2.2,26);cam.lookAt(0,0,0);
+scene.add(new THREE.HemisphereLight(0xfff3d6,0x1a1a1a,1.1));
+const key=new THREE.DirectionalLight(0xffe2a8,2.6);key.position.set(-6,10,8);scene.add(key);
+const rim=new THREE.DirectionalLight(0xc8a45d,1.6);rim.position.set(8,3,-10);scene.add(rim);
+const rig=new THREE.Group(),body=new THREE.Group();rig.add(body);scene.add(rig);
+let prop=null,model=null,Hu=1,Wu=1,W=1,H=1;
+const nozzles=[];for(let z=-5.6;z<=5.6;z+=0.8)nozzles.push(new THREE.Vector3(4.4,-0.75,z));
+function size(){
+  const r=hero.getBoundingClientRect();W=r.width;H=r.height;
+  renderer.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();
+  Hu=2*cam.position.z*Math.tan(THREE.MathUtils.degToRad(cam.fov/2));Wu=Hu*cam.aspect;
+  body.scale.setScalar((Math.max(150,Math.min(W*.18,280))*Hu/H)/11.5);
+}
+addEventListener('resize',size);
+const glbUrl=await new Promise(res=>{if(location.protocol!=='file:')return res('assets/ipaneminha.glb');const sc=document.createElement('script');sc.src='assets/aviao-offline.js';sc.onload=()=>res(window.LB_GLB||'assets/ipaneminha.glb');sc.onerror=()=>res('assets/ipaneminha.glb');document.head.appendChild(sc)});
+new GLTFLoader().load(glbUrl,g=>{
+  model=g.scene;
+  const c=new THREE.Box3().setFromObject(model).getCenter(new THREE.Vector3());
+  model.position.sub(c);
+  prop=model.getObjectByName('Helice');
+  body.add(model);body.rotation.y=Math.PI;
+  size();document.documentElement.classList.add('has3d');P3.ready=true;
+},undefined,e=>console.warn('modelo 3D não carregou',e));
+const P3=window.P3={ready:false};
+let t=0,last=performance.now(),visible=true,vx=0,prevX=0;
+new IntersectionObserver(es=>visible=es[0].isIntersecting).observe(hero);
+const v=new THREE.Vector3();
+P3.spray=()=>{if(!model)return null;const out=[];
+  for(const n of nozzles){model.localToWorld(v.copy(n));v.project(cam);out.push({x:(v.x*.5+.5)*W,y:(-v.y*.5+.5)*H,vx:-Math.abs(vx)*.25-.4});}
+  return out;};
+function frame(now){
+  requestAnimationFrame(frame);
+  const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(!P3.ready||!visible)return;
+  const flying=!still&&(window.LBflying?window.LBflying():true);
+  if(flying)t+=dt;
+  const k=still?.55:(t%16)/16,span=Wu+16,x=-span/2+span*k;
+  const y=Hu/2-Hu*(W<901?.08:.15)+Math.sin(k*Math.PI*2)*.55;
+  rig.position.set(x,y,Math.sin(k*Math.PI)*-3);
+  vx=(x-prevX)*(H/Hu);prevX=x;
+  rig.rotation.set(Math.sin(k*Math.PI*4)*.12+.08,Math.sin(k*Math.PI*2)*.18-.25,Math.cos(k*Math.PI*2)*.07);
+  if(prop&&flying)prop.rotation.x+=dt*60;
+  renderer.render(scene,cam);
+}
+requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
